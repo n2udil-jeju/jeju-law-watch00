@@ -182,7 +182,22 @@ function showBills(){
   if(!completed.length)done.append(el('div','empty','최근 '+completedRange+'일에 처리 완료된 의안이 없거나 확인 가능한 처리일이 없습니다. 저장된 전체 기록을 선택하면 과거 의안도 볼 수 있습니다.'));
   else completionOrder.forEach(kind=>{const matches=completed.filter(b=>completionKind(b)===kind);if(matches.length)done.append(stageCard(completionLabels[kind],matches))});
 }
-function showEvents(){const period=$('recent-period').value;const now=Date.now();const rows=events.filter(v=>{if(period==='all')return true;const date=eventDate(v.detected);return Boolean(date&&now-date.getTime()<=Number(period)*86400000&&now>=date.getTime()-86400000)});const box=$('events');box.replaceChildren();$('recent-count').textContent=period==='all'?'저장된 전체 · '+rows.length+'건':'최근 '+period+'일 · '+rows.length+'건';if(!rows.length){box.append(el('div','empty','해당 기간에 확인된 변경사항이 없습니다. 첫 정상 수집은 기준자료로만 저장됩니다.'));return}rows.slice(0,100).forEach(v=>{const card=el('article','event'),top=el('div','event-top');top.append(el('span','tag',isHistoricalImport(v)?'기존 의안 편입':(v.kind||'변경')));if(isNewEvent(v))top.append(el('span','new-mark','NEW'));top.append(el('strong','',v.title||'변경사항'));top.append(el('time','',v.detected||''));card.append(top);card.append(el('p','',isHistoricalImport(v)?(v.message||'')+' · 과거에 제출된 의안이 수집 범위 확대로 추가됨':(v.message||'')));const bill=bills.find(x=>String(x.number)===String(v.number));if(bill)appendBillLink(card,bill,'해당 의안 상세 보기 ↗');else if(v.schedule_id)addLink(card,v.url,'국회 의사일정 원문 ↗');else if(v.kind==='법령 기본정보')addLink(card,v.url,'법령 원문 확인 ↗');else card.append(el('span','muted','의안 상세주소 확인 중'));box.append(card)});if(rows.length>100)box.append(el('p','fine','최근 100건만 화면에 표시됩니다.'))}
+// 기본 최근 7일: NEW와 같은 기준으로 과거 편입 및 오감지 이력을 제외한다.
+function isLegacyScheduleMismatch(ev){
+  if(!String(ev?.kind||'').startsWith('위원회 일정'))return false;
+  const parts=String(ev.message||'').split(' · ');
+  return parts[1]==='위원회 전체회의' && /소위원회|소위회의/.test(parts[3]||'');
+}
+function recentEventRows(period){
+  const now=Date.now();
+  return events.filter(v=>{
+    if(period==='all')return true;
+    if(period==='7')return isNewEvent(v)&&!isLegacyScheduleMismatch(v);
+    const date=eventDate(v.detected);
+    return Boolean(date&&now-date.getTime()<Number(period)*86400000&&now>=date.getTime());
+  });
+}
+function showEvents(){const period=$('recent-period').value;const rows=recentEventRows(period);const box=$('events');box.replaceChildren();$('recent-count').textContent=period==='all'?'저장된 전체 · '+rows.length+'건':'최근 '+period+'일 · '+rows.length+'건';if(!rows.length){box.append(el('div','empty','해당 기간에 확인된 변경사항이 없습니다. 첫 정상 수집은 기준자료로만 저장됩니다.'));return}rows.slice(0,100).forEach(v=>{const card=el('article','event'),top=el('div','event-top');top.append(el('span','tag',isHistoricalImport(v)?'기존 의안 편입':(v.kind||'변경')));if(isNewEvent(v))top.append(el('span','new-mark','NEW'));top.append(el('strong','',v.title||'변경사항'));top.append(el('time','',v.detected||''));card.append(top);card.append(el('p','',isHistoricalImport(v)?(v.message||'')+' · 과거에 제출된 의안이 수집 범위 확대로 추가됨':(v.message||'')));const bill=bills.find(x=>String(x.number)===String(v.number));if(bill)appendBillLink(card,bill,'해당 의안 상세 보기 ↗');else if(v.schedule_id)addLink(card,v.url,'국회 의사일정 원문 ↗');else if(v.kind==='법령 기본정보')addLink(card,v.url,'법령 원문 확인 ↗');else card.append(el('span','muted','의안 상세주소 확인 중'));box.append(card)});if(rows.length>100)box.append(el('p','fine','최근 100건만 화면에 표시됩니다.'))}
 function isUpcoming(s){
   if(String(s.date||'')>kstDay())return true;
   if(String(s.date||'')!==kstDay())return false;
@@ -226,5 +241,5 @@ async function init(){try{const response=await fetch('data/monitor.json?ts='+Dat
   $('source-status').textContent=`수집 상태: 국회 ${as} · 법제처 ${law} · 통합 의안검색 ${src.integrated_bills?.status||'미확인'} · 위원회 일정 ${scheduleStatus} · 심사단계 상세 ${detail?.details??0}/${detail?.total??bills.length}건 · 회의정보 ${detail?.meetings??0}/${detail?.total??bills.length}건 · 대안 연결 확인 ${altStats.linked??0}건 · 연결 미확인 ${remain}건`;
   const opts=[...new Set(bills.map(stageOf))].sort();opts.forEach(x=>{const option=el('option','',x);option.value=x;$('stage').append(option)});
   if(Date.now()>=Date.parse('2028-05-30T00:00:00+09:00')){$('term-note').textContent='제22대 국회 임기가 종료되었습니다. 미처리 의안의 임기만료폐기 여부는 국회 공식 처리결과가 확인될 때만 반영합니다.';}const lawInfo=d.law;const box=$('law-card');box.replaceChildren();if(lawInfo){box.append(el('p','law-title',lawInfo.title||'제주특별법'));const info=el('div','law-info');[['공포일',fmtDate(lawInfo.published)],['시행일',fmtDate(lawInfo.effective)],['공포번호',lawInfo.number||'미확인'],['제·개정',lawInfo.amendment||'미확인']].forEach(([k,v])=>{const x=el('span');x.append(el('strong','',k+' '));x.append(document.createTextNode(v));info.append(x)});box.append(info)}else box.append(el('div','empty','법제처의 현행법 정보가 아직 확인되지 않았습니다.'));
-  $('search').addEventListener('input',showBills);$('stage').addEventListener('change',showBills);$('proposer-type').addEventListener('change',showBills);$('completed-range').addEventListener('change',showBills);$('recent-period').addEventListener('change',showEvents);showBills();showEvents();showCommitteeSchedules();showAgenda()}catch(err){$('notice').textContent='사이트 데이터 파일을 읽지 못했습니다. GitHub Actions 배포 상태를 확인하세요.';$('notice').className='notice warn';}}
+  $('search').addEventListener('input',showBills);$('stage').addEventListener('change',showBills);$('proposer-type').addEventListener('change',showBills);$('completed-range').addEventListener('change',showBills);$('recent-period').value='7';$('recent-period').addEventListener('change',showEvents);showBills();showEvents();showCommitteeSchedules();showAgenda()}catch(err){$('notice').textContent='사이트 데이터 파일을 읽지 못했습니다. GitHub Actions 배포 상태를 확인하세요.';$('notice').className='notice warn';}}
 init();
