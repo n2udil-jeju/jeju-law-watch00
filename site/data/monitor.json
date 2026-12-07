@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 20:41 KST",
+  "checked_at": "2026-12-07 21:40 KST",
   "bills": [
     {
       "number": "2222797",
@@ -2811,6 +2811,17 @@
   ],
   "events": [
     {
+      "number": "",
+      "schedule_id": "96562e0be6d82a2ff9aaf144",
+      "title": "행정안전위원회 법안심사소위원회 일정",
+      "related_bill_numbers": [],
+      "confirmed_bill_numbers": [],
+      "detected": "2026-12-07 21:40 KST",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121640",
+      "kind": "위원회 일정 신규",
+      "message": "행정안전위원회 · 법안심사제1소위원회 · 2026-12-08 10:00 · 공개 안건 중 제주특별법 없음"
+    },
+    {
       "kind": "위원회 일정 신규",
       "number": "",
       "schedule_id": "915d2abe6ac94b9adbf1f506",
@@ -3617,25 +3628,25 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-07 20:41 KST",
+      "checked_at": "2026-12-07 21:40 KST",
       "integrated_additions": 3
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2026-12-07 20:41 KST",
+      "checked_at": "2026-12-07 21:40 KST",
       "queries": 4,
-      "count": 5
+      "count": 6
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2026-12-07 20:41 KST",
+      "checked_at": "2026-12-07 21:40 KST",
       "details": 29,
       "meetings": 26,
       "total": 29
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-07 20:41 KST",
+      "checked_at": "2026-12-07 21:40 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인"
@@ -3657,11 +3668,11 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-07 20:41 KST"
+      "checked_at": "2026-12-07 21:40 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2026-12-07 20:41 KST",
+      "checked_at": "2026-12-07 21:40 KST",
       "confirmed": 29,
       "total": 29,
       "queries": 0,
@@ -3732,7 +3743,7 @@
         "2221583",
         "2221642"
       ],
-      "agenda_checked_at": "2026-12-07 20:41 KST",
+      "agenda_checked_at": "2026-12-07 21:40 KST",
       "agenda_baseline": [
         {
           "id": "bill:2221583",
@@ -3797,7 +3808,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 20:41 KST",
+      "agenda_checked_at": "2026-12-07 21:40 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3837,7 +3848,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 20:41 KST",
+      "agenda_checked_at": "2026-12-07 21:40 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3877,7 +3888,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 20:41 KST",
+      "agenda_checked_at": "2026-12-07 21:40 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3896,7 +3907,47 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 20:41 KST",
+      "agenda_checked_at": "2026-12-07 21:40 KST",
+      "agenda_baseline": [],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
+    },
+    {
+      "id": "96562e0be6d82a2ff9aaf144",
+      "kind": "법안심사소위원회",
+      "committee": "행정안전위원회",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "title": "법안심사제1소위원회",
+      "session": "제439회국회(정기회)",
+      "degree": "7",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121640",
+      "related_bill_numbers": [
+        "2200931",
+        "2202231",
+        "2203108",
+        "2207167",
+        "2209705",
+        "2210719",
+        "2213781",
+        "2213827",
+        "2214954",
+        "2216750",
+        "2217324",
+        "2217447",
+        "2218132",
+        "2219514",
+        "2220553",
+        "2220630",
+        "2221583",
+        "2221642",
+        "2222555",
+        "2222797"
+      ],
+      "agenda_status": "공개 안건 중 제주특별법 없음",
+      "agenda_items": [],
+      "confirmed_bill_numbers": [],
+      "agenda_checked_at": "2026-12-07 21:40 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
