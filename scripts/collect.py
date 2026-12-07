@@ -505,8 +505,12 @@ def classify_bill(bill):
     elif dt('CMT_PROC_DT'):
         # 심사결과가 대안반영·폐기일 수도 있어 '의결' 대신 공식 자료의 '처리' 사용.
         stage, rank = '소관위 처리', 65
-    elif any(m.get('committee_type') == '법안심사소위원회' and m.get('date')
+    elif any(m.get('date') and (m.get('committee_type') == '법안심사소위원회' or
+             (m.get('committee_type') == '소관위원회' and
+              re.search(r'소위회의|소위원회|법안소위|법안심사소위', str(m.get('name') or ''))))
              for m in bill.get('meetings', [])):
+        # 국회 공식 회의명 '제4차 소위회의'도 법안소위 기록으로 분류.
+        # 기존 회의 식별자는 유지하여 과거 변경이력과의 연결을 보존한다.
         stage, rank = '소관위 심사(법안소위)', 58
     elif dt('CMT_PRESENT_DT') and any(
             m.get('committee_type') == '소관위원회' and m.get('date')
@@ -910,9 +914,9 @@ def detect_events(old, bills, law, assembly_ok, law_ok, ts):
                 changes.append({'kind': '처리결과 변경', 'number': bill['number'], 'title': bill['title'],
                     'message': f"의안번호 {bill['number']} · {before.get('status', '미확인')} → {bill.get('status', '미확인')}",
                     'detected': ts, 'url': bill['url']})
-            elif before.get('details_ok') and bill.get('details_ok') and (before.get('stage') != bill.get('stage')):
+            elif before.get('details_ok') and bill.get('details_ok') and (classify_bill(before)['stage'] != bill.get('stage')):
                 changes.append({'kind': '심사단계 변경', 'number': bill['number'], 'title': bill['title'],
-                    'message': f"의안번호 {bill['number']} · {before.get('stage')} → {bill.get('stage')}",
+                    'message': f"의안번호 {bill['number']} · {classify_bill(before)['stage']} → {bill.get('stage')}",
                     'detected': ts, 'url': bill['url']})
             if (before and bill.get('related_alternative') and
                 tuple((before.get('related_alternative') or {}).get(k) for k in ('number','promulgation_date','law_number')) !=
