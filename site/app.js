@@ -65,7 +65,52 @@ const completionLabels={alternative_unverified:'대안반영(공포 미확인·�
 function completionKind(b){if(b.completion_kind&&completionLabels[b.completion_kind])return b.completion_kind;const s=String(b.status||'').replace(/\s/g,'');if(b.group==='promulgated'||(s.includes('공포')&&!s.includes('공포전')))return 'promulgated';if(s.includes('대안반영폐기')||s.includes('수정안반영폐기'))return 'alternative_unverified';if(s.includes('철회'))return 'withdrawn';if(s.includes('부결'))return 'rejected';if(s.includes('폐기')||s.includes('불부의'))return 'discarded';return 'other'}
 function groupOf(b){if(b.group==='ongoing')return 'ongoing';if(b.group==='completed'||b.group==='closed'||b.group==='promulgated')return 'completed';const s=String(b.status||'').replace(/\s/g,'');return ['공포','대안반영폐기','수정안반영폐기','철회','부결','폐기','불부의'].some(x=>s.includes(x))?'completed':'ongoing'}
 function stageOf(b){return b.stage||(groupOf(b)==='ongoing'?'세부 심사단계 미확인':'처리 종료')}
-function displaySort(a,b){return Number(Boolean(updateForBill(b)))-Number(Boolean(updateForBill(a)))||String(b.date||'').localeCompare(String(a.date||''))||String(b.number||'').localeCompare(String(a.number||''))}
+// 표의 그룹은 진행단계, 개별 행은 확인된 구체적 심사절차와 날짜를 표시한다.
+function stageDay(v){const d=fmtDate(v);return /^\d{4}-\d{2}-\d{2}$/.test(d)&&!Number.isNaN(Date.parse(d+'T00:00:00Z'))?d:''}
+function stageRank(b){const n=Number(b.rank);return Number.isFinite(n)&&n>0&&n<999?n:-1}
+function subMeeting(m){return m.committee_type==='법안심사소위원회'||/소위회의|소위원회|법안소위|법안심사소위/.test(String(m.name||''))}
+function latestProgress(b){
+  const stage=stageOf(b),d=b.details||{},dates=b.dates||{},val=k=>d[k]||dates[k]||'',
+    basic=(label,date,result='')=>({label,date:stageDay(date),result}),
+    meetings=Array.isArray(b.meetings)?b.meetings:[];
+  if(groupOf(b)==='completed'){
+    if(completionKind(b)==='promulgated')return basic(stage,b.related_alternative?.promulgation_date||b.promulgation_date||val('PROMULGATION_DT')||val('PROMUL_DT')||val('PROM_DT'));
+    return basic(stage,val('PROC_DT')||val('CMT_PROC_DT'));
+  }
+  if(stage.startsWith('정부 이송'))return basic('정부 이송',val('GOV_SUBMIT_DT'));
+  if(stage.startsWith('본회의 의결'))return basic('본회의 의결',val('PROC_DT'),val('PROC_RESULT_CD'));
+  if(stage==='소관위 처리')return basic(stage,val('CMT_PROC_DT'),val('CMT_PROC_RESULT_CD'));
+  if(stage==='법사위 처리')return basic(stage,val('LAW_PROC_DT'),val('LAW_PROC_RESULT_CD'));
+  if(stage==='소관위 접수')return basic(stage,val('COMMITTEE_DT'));
+  if(stage==='법사위 접수')return basic(stage,val('LAW_SUBMIT_DT'));
+  if(stage==='소관위 상정')return basic(stage,val('CMT_PRESENT_DT'));
+  if(stage==='법사위 상정')return basic(stage,val('LAW_PRESENT_DT'));
+  if(stage.includes('심사')){
+    const law=stage.startsWith('법사위'),subOnly=stage.includes('법안소위');
+    const candidates=[];
+    // 같은 회의에 여러 절차가 있으면 해당 일자 중 가장 구체적인 후속 절차를 선택.
+    const steps=[['상정',1],['제안설명',2],['검토보고',3],['대체토론',4],['소위회부',5],['축조심사',6],['소위심사보고',7],['의결',8]];
+    for(const m of meetings){
+      if(law?m.committee_type!=='법제사법위원회':!['소관위원회','법안심사소위원회'].includes(m.committee_type))continue;
+      const sub=subMeeting(m);if(subOnly&&!sub)continue;
+      const date=stageDay(m.date);if(!date)continue;
+      const result=String(m.result||'').replace(/\s/g,'');
+      for(const [step,order] of steps){if(!result.split(/[\/·,;]+/).includes(step))continue;
+        const prefix=law?(sub?'법사위 소위':'법사위'):(sub?'법안소위':'소관위');
+        const label=step==='소위회부'?(law?'법사위 소위 회부':'법안소위 회부'):prefix+' '+step;
+        candidates.push({label,date,result:'',order});
+      }
+      if(!candidates.some(c=>c.date===date))candidates.push({label:law?'법사위 회의 확인':sub?'법안소위 회의 확인':'소관위 회의 확인',date,result:'',order:0});
+    }
+    candidates.sort((a,b)=>b.date.localeCompare(a.date)||b.order-a.order);
+    if(candidates.length)return candidates[0];
+    if(subOnly)return basic(stage,'');
+    return basic(law?'법사위 상정':'소관위 상정',val(law?'LAW_PRESENT_DT':'CMT_PRESENT_DT'));
+  }
+  return basic(stage,stage.startsWith('접수(')?b.date:'');
+}
+function stageCell(b){const info=latestProgress(b),cell=el('td');cell.append(el('div','',info.label));cell.append(el('div','muted',info.date?'('+info.date+')':'(일자 미확인)'));if(info.result)cell.append(el('div','muted',(stageOf(b)==='소관위 처리'?'소관위 결과: ':stageOf(b)==='법사위 처리'?'법사위 결과: ':'결과: ')+info.result));return cell}
+function displaySort(a,b){return Number(Boolean(updateForBill(b)))-Number(Boolean(updateForBill(a)))||latestProgress(b).date.localeCompare(latestProgress(a).date)||String(b.date||'').localeCompare(String(a.date||''))||String(b.number||'').localeCompare(String(a.number||''))}
 // 의안 원문 링크는 국회의 *개별 의안* 상세 URL임을 확인한 경우에만 제공합니다.
 const validBillId=id=>/^(?:PRC_[A-Za-z0-9]{12,64}|[0-9]{4,15})$/.test(String(id||''));
 function billDetailUrl(b){
@@ -118,7 +163,7 @@ function billTable(rows){const wrap=el('div','table-scroll');const tbl=el('table
   if(upd){nameCell.append(el('span','new-mark','NEW'));nameCell.append(el('div','bill-update',billUpdateLabel(upd,b)));}nameCell.append(el('div','muted',`${proposerType(b)==='government'?'정부제출 · ':proposerType(b)==='committee'?'위원회 제안 · ':'의원발의 · '}${b.proposer||'제안자 미확인'} · ${fmtDate(b.date)}`));if(b.committee)nameCell.append(el('div','muted',b.committee));
   if(b.related_alternative?.number){const linked=b.related_alternative;const published=Boolean(linked.promulgation_date&&linked.law_number);const info=el('div','alt-inline',published?`대안 ${linked.number}호 → 법률 제${linked.law_number}호 · ${fmtDate(linked.promulgation_date)} 공포`:`관련 대안 ${linked.number}호 확인 · 공포 여부 확인 중`);nameCell.append(info)}
   if(b.official_alternative&&b.law_number){nameCell.append(el('div','alt-inline',`위원회 대안 · 법률 제${b.law_number}호 공포`))}
-  tr.append(nameCell);tr.append(el('td','',stageOf(b)));tr.append(el('td','',b.status||'미확인'));const td=el('td');const button=el('button','details-btn','경과 보기 +');button.type='button';button.setAttribute('aria-expanded','false');button.addEventListener('click',()=>{const on=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!on));button.textContent=on?'경과 보기 +':'접기 −';if(on){if(tr.nextElementSibling?.classList.contains('detail-row'))tr.nextElementSibling.remove()}else appendDetails(tr,b)});td.append(button);td.append(el('div','link-gap'));appendBillLink(td,b,'의안·공포 상세정보 ↗');tr.append(td);tbody.append(tr)});tbl.append(tbody);wrap.append(tbl);return wrap}
+  tr.append(nameCell);tr.append(stageCell(b));tr.append(el('td','',b.status||'미확인'));const td=el('td');const button=el('button','details-btn','경과 보기 +');button.type='button';button.setAttribute('aria-expanded','false');button.addEventListener('click',()=>{const on=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!on));button.textContent=on?'경과 보기 +':'접기 −';if(on){if(tr.nextElementSibling?.classList.contains('detail-row'))tr.nextElementSibling.remove()}else appendDetails(tr,b)});td.append(button);td.append(el('div','link-gap'));appendBillLink(td,b,'의안·공포 상세정보 ↗');tr.append(td);tbody.append(tr)});tbl.append(tbody);wrap.append(tbl);return wrap}
 function stageCard(label,rows){const section=el('section','stage-card');const head=el('div','stage-head');head.append(el('h4','',label));head.append(el('span','pill',rows.length+'건'));section.append(head);section.append(billTable(rows));return section}
 function showBills(){
   const term=$('search').value.trim().toLowerCase(),stage=$('stage').value,
@@ -133,11 +178,11 @@ function showBills(){
   $('completed-total').textContent=completed.length+'건'+(completed.length!==completedAll.length?' (전체 '+completedAll.length+'건)':'');
   const open=$('ongoing-groups'),done=$('completed-groups');open.replaceChildren();done.replaceChildren();
   if(!ongoing.length)open.append(el('div','empty','표시할 진행 중 의안이 없습니다.'));
-  else {const byStage=new Map();for(const b of ongoing){const rank=Number(b.rank??999),name=stageOf(b),key=rank+'|'+name;if(!byStage.has(key))byStage.set(key,{rank,name,rows:[]});byStage.get(key).rows.push(b)}[...byStage.values()].sort((a,b)=>a.rank-b.rank||a.name.localeCompare(b.name)).forEach(g=>open.append(stageCard(g.name,g.rows)))}
+  else {const byStage=new Map();for(const b of ongoing){const rank=stageRank(b),name=stageOf(b),key=rank+'|'+name;if(!byStage.has(key))byStage.set(key,{rank,name,rows:[]});byStage.get(key).rows.push(b)}[...byStage.values()].sort((a,b)=>b.rank-a.rank||a.name.localeCompare(b.name)).forEach(g=>open.append(stageCard(g.name,g.rows)))}
   if(!completed.length)done.append(el('div','empty','최근 '+completedRange+'일에 처리 완료된 의안이 없거나 확인 가능한 처리일이 없습니다. 저장된 전체 기록을 선택하면 과거 의안도 볼 수 있습니다.'));
   else completionOrder.forEach(kind=>{const matches=completed.filter(b=>completionKind(b)===kind);if(matches.length)done.append(stageCard(completionLabels[kind],matches))});
 }
-function showEvents(){const period=$('recent-period').value;const now=Date.now();const rows=events.filter(v=>period==='all'||(eventDate(v)&&now-eventDate(v.detected).getTime()<=Number(period)*86400000&&now>=eventDate(v.detected).getTime()-86400000));const box=$('events');box.replaceChildren();$('recent-count').textContent=period==='all'?'저장된 전체 · '+rows.length+'건':'최근 '+period+'일 · '+rows.length+'건';if(!rows.length){box.append(el('div','empty','해당 기간에 확인된 변경사항이 없습니다. 첫 정상 수집은 기준자료로만 저장됩니다.'));return}rows.slice(0,100).forEach(v=>{const card=el('article','event'),top=el('div','event-top');top.append(el('span','tag',isHistoricalImport(v)?'기존 의안 편입':(v.kind||'변경')));if(isNewEvent(v))top.append(el('span','new-mark','NEW'));top.append(el('strong','',v.title||'변경사항'));top.append(el('time','',v.detected||''));card.append(top);card.append(el('p','',isHistoricalImport(v)?(v.message||'')+' · 과거에 제출된 의안이 수집 범위 확대로 추가됨':(v.message||'')));const bill=bills.find(x=>String(x.number)===String(v.number));if(bill)appendBillLink(card,bill,'해당 의안 상세 보기 ↗');else if(v.schedule_id)addLink(card,v.url,'국회 의사일정 원문 ↗');else if(v.kind==='법령 기본정보')addLink(card,v.url,'법령 원문 확인 ↗');else card.append(el('span','muted','의안 상세주소 확인 중'));box.append(card)});if(rows.length>100)box.append(el('p','fine','최근 100건만 화면에 표시됩니다.'))}
+function showEvents(){const period=$('recent-period').value;const now=Date.now();const rows=events.filter(v=>{if(period==='all')return true;const date=eventDate(v.detected);return Boolean(date&&now-date.getTime()<=Number(period)*86400000&&now>=date.getTime()-86400000)});const box=$('events');box.replaceChildren();$('recent-count').textContent=period==='all'?'저장된 전체 · '+rows.length+'건':'최근 '+period+'일 · '+rows.length+'건';if(!rows.length){box.append(el('div','empty','해당 기간에 확인된 변경사항이 없습니다. 첫 정상 수집은 기준자료로만 저장됩니다.'));return}rows.slice(0,100).forEach(v=>{const card=el('article','event'),top=el('div','event-top');top.append(el('span','tag',isHistoricalImport(v)?'기존 의안 편입':(v.kind||'변경')));if(isNewEvent(v))top.append(el('span','new-mark','NEW'));top.append(el('strong','',v.title||'변경사항'));top.append(el('time','',v.detected||''));card.append(top);card.append(el('p','',isHistoricalImport(v)?(v.message||'')+' · 과거에 제출된 의안이 수집 범위 확대로 추가됨':(v.message||'')));const bill=bills.find(x=>String(x.number)===String(v.number));if(bill)appendBillLink(card,bill,'해당 의안 상세 보기 ↗');else if(v.schedule_id)addLink(card,v.url,'국회 의사일정 원문 ↗');else if(v.kind==='법령 기본정보')addLink(card,v.url,'법령 원문 확인 ↗');else card.append(el('span','muted','의안 상세주소 확인 중'));box.append(card)});if(rows.length>100)box.append(el('p','fine','최근 100건만 화면에 표시됩니다.'))}
 function isUpcoming(s){
   if(String(s.date||'')>kstDay())return true;
   if(String(s.date||'')!==kstDay())return false;
