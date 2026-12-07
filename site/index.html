@@ -21,7 +21,7 @@
     <div class="hero-foot"><span id="last-check">데이터 확인 중</span><span>·</span><span>약 30분 간격 자동 확인 시도</span></div>
   </div></header>
   <main class="page">
-    <section id="notice" class="notice" role="status">국회·법제처 공식 API 기반 입법정보 서비스입니다. 연결 상태 확인 중</section>
+    <section id="notice" class="notice" role="status">국회 공식 API 기반 입법정보 서비스입니다. 연결 상태 확인 중</section>
     <section class="stats" aria-label="입법동향 요약">
       <div class="stat"><strong id="count-bills">–</strong><span>제22대 국회 수집 의안(누적)</span><small id="bill-breakdown" class="stat-note">제안주체별 건수 확인 중</small></div>
       <div class="stat"><strong id="count-pending">–</strong><span>입법 진행 중</span><small id="pending-breakdown" class="stat-note">국회 계류·공포 전</small></div>
@@ -36,7 +36,7 @@
     </section>
     <section class="section" id="recent">
       <div class="section-head"><div><div class="eyebrow dark">CHANGE LOG</div><h2>최근 변경사항</h2></div><span class="pill" id="recent-count">최근 30일 · 확인 중</span></div>
-      <div class="tools"><label for="recent-period">표시 기간</label><select id="recent-period"><option value="7">최근 7일</option><option selected value="30">최근 30일</option><option value="90">최근 90일</option><option value="all">저장된 전체 기록</option></select></div>
+      <div class="tools"><label for="recent-period">표시 기간</label><select id="recent-period"><option selected value="7">최근 7일</option><option value="30">최근 30일</option><option value="90">최근 90일</option><option value="all">저장된 전체 기록</option></select></div>
       <div id="events" class="event-list"><div class="empty">변경 기록 확인 중</div></div>
       <p class="fine">30분은 <b>조회 시도 간격</b>입니다. 변경 이력은 조회 때마다 사라지지 않으며 최대 2년·1,000건 범위에서 보관합니다. 첫 정상 수집은 기준자료만 저장하므로 변경 기록이 생기지 않습니다. 신규·변경사항은 <b>7일간 NEW와 굵은 글씨</b>로 표시합니다. 과거 회의기록의 뒤늦은 수집 및 단순 위원회 일정은 개별 의안의 NEW 표시에서 제외합니다.</p>
     </section>
@@ -49,7 +49,7 @@
       <div class="section-head"><div><div class="eyebrow dark">LEGISLATIVE TRACKER</div><h2>제주특별법 관련 의안</h2></div><a class="soft-link" href="https://likms.assembly.go.kr/bill/main.do" rel="noopener noreferrer" target="_blank">국회 의안정보 ↗</a></div>
       <p class="fine">법률안의 <b>접수 → 소관위 접수·상정·심사·처리 → 법사위 접수·상정·심사·처리 → 본회의 → 정부 이송</b> 순으로 표시합니다. 회의·심사 단계는 실제 자료로 확인된 경우에만 표시합니다. 의안번호나 법률안명을 누르면 국회 의안정보시스템 또는 국민참여입법센터의 해당 의안 상세페이지로 연결됩니다.</p>
       <p class="fine" id="term-note"><b>제22대 국회:</b> 2024. 5. 30. ~ 2028. 5. 29. 의원발의안·정부제출안·위원회 대안을 모두 포함합니다. 정부제출안도 국회에 제출된 뒤에는 같은 국회 심사절차를 거칩니다. 별도 정부입법 추진단계(국회 제출 전)는 이 목록에 포함되지 않습니다.</p>
-      <div class="filters"><label class="sr-only" for="search">검색</label><input type="search" id="search" placeholder="의안번호·법률안명·제안자 검색"><label for="proposer-type">제안주체</label><select id="proposer-type"><option value="">전체</option><option value="members">의원발의</option><option value="government">정부제출</option><option value="committee">위원회 대안</option></select><label class="sr-only" for="stage">처리단계</label><select id="stage"><option value="">모든 처리단계</option></select></div>
+      <div class="filters"><label class="sr-only" for="search">검색</label><input type="search" id="search" placeholder="의안번호·제안자·주요내용 검색"><label for="proposer-type">제안주체</label><select id="proposer-type"><option value="">전체</option><option value="members">의원발의</option><option value="government">정부제출</option><option value="committee">위원회 대안</option></select><label class="sr-only" for="stage">처리단계</label><select id="stage"><option value="">모든 처리단계</option></select></div>
       <div class="list-heading"><h3>진행 중인 의안</h3><span class="pill" id="ongoing-total">확인 중</span></div>
       <div id="ongoing-groups" class="stage-groups"><div class="empty">조회 중</div></div>
       <div class="list-heading extra-top"><h3>처리 완료된 의안</h3><span class="pill" id="completed-total">확인 중</span></div>
@@ -62,8 +62,8 @@
     </section>
     <section class="section" id="law">
       <div class="section-head"><div><div class="eyebrow dark">OFFICIAL LAW</div><h2>현행 제주특별법</h2></div><a class="soft-link" href="https://www.law.go.kr/법령/제주특별자치도설치및국제자유도시조성을위한특별법" rel="noopener noreferrer" target="_blank">국가법령정보센터 ↗</a></div>
-      <div class="law-card" id="law-card"><div class="empty">확인 중</div></div>
+      <p class="fine">현행 법령 본문·연혁·신구법 비교는 국가법령정보센터에서 직접 확인하세요.</p>
     </section>
     <footer><p><strong>비공식 공개 정보 서비스</strong> · 국회·정부 또는 제주특별자치도의 공식 홈페이지가 아닙니다.</p><p>출처: <a href="https://open.assembly.go.kr" target="_blank" rel="noopener noreferrer">열린국회정보</a> · <a href="https://www.law.go.kr" target="_blank" rel="noopener noreferrer">국가법령정보센터</a>. 공개 지연·오류가 있을 수 있으므로 중요 사안은 반드시 공식 원문을 확인하세요.</p><p id="source-status"></p></footer>
-  </main><script src="app.js?v=20261207-agenda" defer></script>
+  </main><script src="app.js?v=20261207-summary-v1" defer></script>
 </body></html>
