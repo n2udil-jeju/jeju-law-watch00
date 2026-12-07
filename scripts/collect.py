@@ -1,6 +1,6 @@
 """제주특별법 공개 입법동향 수집: 공식 API만 이용하고 미확인 사항은 미확인으로 표시.
 
-기본: 22대 의원발의법률안 + 법제처 법률기본정보.
+기본: 22대 의원발의법률안 + 국회 제안이유 및 주요내용.
 보완(조회 가능한 경우): 국회 TVBPMBILL11 단계별 심사일, BILLJUDGECONF 상임위 회의.
 정부안·위원회안 전체포괄 및 법률-개별의안 공포 연결은 아직 완전 검증되지 않음.
 """
@@ -16,7 +16,6 @@ import re
 import sys
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
@@ -822,79 +821,7 @@ def detect_schedule_events(old, schedules, ts, source_ok):
                                     'message': prefix + ' · 최신 공개 목록에서 미검출(취소 여부 미확인): ' + entry['title']})
     return changes
 
-def _law_name(value):
-    """국가법령정보센터 법령명의 공백 차이는 검색 비교에서만 무시한다."""
-    return re.sub(r'\s+', '', str(value or ''))
-
-
-def _law_record_to_public(record):
-    """목록 응답 중 제주특별법과 정확히 일치하는 법령만 선택한다."""
-    name = record.get('법령명한글') or record.get('법령명') or ''
-    if _law_name(name) != _law_name(TITLE):
-        return None
-    return {'title': TITLE, 'published': str(record.get('공포일자') or ''),
-            'effective': str(record.get('시행일자') or ''),
-            'number': str(record.get('공포번호') or ''),
-            'amendment': str(record.get('제개정구분명') or ''),
-            'serial': str(record.get('법령일련번호') or ''),
-            'url': 'https://www.law.go.kr/법령/제주특별자치도설치및국제자유도시조성을위한특별법'}
-
-
-def _parse_law_xml(raw):
-    try:
-        root = ET.fromstring(raw)
-    except ET.ParseError as exc:
-        # 본문 일부(개인 인증값, URL, 화면 오류 등)가 로그에 찍히지 않게 한다.
-        raise ValueError('법제처 XML 형식 오류: ' + str(exc)) from exc
-    for node in root.iter():
-        name = (node.findtext('법령명한글') or node.findtext('법령명') or '').strip()
-        if _law_name(name) == _law_name(TITLE):
-            record = {k: node.findtext(k) for k in
-                      ('법령명한글', '법령명', '공포일자', '시행일자', '공포번호', '제개정구분명', '법령일련번호')}
-            return _law_record_to_public(record)
-    raise ValueError('법제처 XML 응답에서 제주특별법 법령을 찾지 못함')
-
-
-def _parse_law_json(raw):
-    try:
-        obj = json.loads(raw.decode('utf-8-sig'))
-    except (UnicodeError, json.JSONDecodeError) as exc:
-        raise ValueError('법제처 JSON 형식 오류') from exc
-    # 국가법령정보센터 목록 JSON: {"LawSearch": {"law": [...]}} (단건은 dict일 수 있음)
-    if not isinstance(obj, dict):
-        raise ValueError('법제처 JSON 구조 오류')
-    found = obj.get('LawSearch', obj)
-    if isinstance(found, dict):
-        found = found.get('law', found.get('법령', found))
-    if isinstance(found, dict):
-        found = [found]
-    if not isinstance(found, list):
-        raise ValueError('법제처 JSON 목록 구조 오류')
-    for record in found:
-        if isinstance(record, dict):
-            value = _law_record_to_public(record)
-            if value:
-                return value
-    raise ValueError('법제처 JSON 응답에서 제주특별법 법령을 찾지 못함')
-
-
-def get_law(oc):
-    """XML 응답이 손상되면 공식 JSON API로 재조회한다. 성공 못 하면 오류를 유지한다."""
-    params = {'OC': oc, 'target': 'law', 'query': TITLE, 'display': 100, 'sort': 'ddes'}
-    base = 'https://www.law.go.kr/DRF/lawSearch.do'
-    raw = request(base, {**params, 'type': 'XML'})
-    try:
-        return _parse_law_xml(raw)
-    except ValueError as xml_exc:
-        # XML 응답 오류 페이지를 법령 데이터라고 오인하지 않고 JSON으로 한 번만 재시도.
-        raw_json = request(base, {**params, 'type': 'JSON'})
-        try:
-            return _parse_law_json(raw_json)
-        except ValueError as json_exc:
-            raise ValueError(f'{xml_exc}; JSON 재조회도 실패: {json_exc}. LAW_OC 인증값·허용IP·API 응답 형식 확인 필요') from json_exc
-
-
-def detect_events(old, bills, law, assembly_ok, law_ok, ts):
+def detect_events(old, bills, assembly_ok, ts):
     changes = []
     if assembly_ok and old.get('sources', {}).get('assembly', {}).get('status') in ('정상', '일부 확인'):
         prev = {b['number']: b for b in old.get('bills', [])}
@@ -931,14 +858,6 @@ def detect_events(old, bills, law, assembly_ok, law_ok, ts):
                     'related_bill_numbers': [bill['number'], linked['number']]})
             if before:
                 changes.extend(meeting_changes(before, bill, bill, ts))
-    previous_law = old.get('law')
-    if law_ok and previous_law and old.get('sources', {}).get('law', {}).get('status') == '정상':
-        keys = ['published', 'effective', 'number', 'amendment', 'serial']
-        diff = [(k, previous_law.get(k), law.get(k)) for k in keys if previous_law.get(k) != law.get(k)]
-        if diff:
-            msg = ', '.join(f"{k}: {a or '미확인'} → {b or '미확인'}" for k, a, b in diff)
-            changes.append({'kind': '법령 기본정보', 'title': TITLE,
-                'message': msg + ' (조문 변경 여부는 별도 확인 필요)', 'detected': ts, 'url': law['url']})
     return changes
 
 
@@ -1036,14 +955,115 @@ def combine_alternatives(bills, seed, old, discovery_complete=False):
                                  'tracked_alternatives':len(mappings['alternatives'])}
 
 
+
+# proposal-summary-v1: 국회 제안이유 원문 수집 및 원문 기반 문장 발췌.
+SUMMARY_CODE = 'BPMBILLSUMMARY'
+SUMMARY_FIELDS = ('BILL_SUMMARY','SUMMARY','SUMMARY_CN','BILL_SUMMARY_CN','BILL_SUMMARY_CONT',
+                  'SUMMARY_CONTENT','PROPOSE_REASON','PROPOSAL_REASON','BILL_REASON','BILL_SUMRY',
+                  'BILL_SUMMARY_TEXT','BILL_SUMMARY_CONTENT','BILL_SUMMRY','BILL_CONT','BILL_CONTENT',
+                  'BILL_CN','BILL_SUMMARY_HTML','BILL_SUMMARY_NM','SUMMRY','SUMMARY_TEXT',
+                  'PROPOSE_REASON_CN','PROPOSAL_REASON_CN','BILL_SMMRY','SMMRY','제안이유 및 주요내용')
+SUMMARY_KEYS = ('proposal_text','proposal_summary','proposal_summary_source','proposal_summary_checked_at',
+                'proposal_summary_status','proposal_summary_attempted_at','proposal_summary_field')
+
+def plain_proposal(value):
+    text = unescape(str(value or '')).replace('\r\n','\n').replace('\r','\n')
+    text = re.sub(r'(?is)<(?:script|style)\b[^>]*>.*?</(?:script|style)>','',text)
+    text = re.sub(r'(?i)</?(?:br|p|div|li|tr|ul|ol)\b[^>]*>', '\n', text)
+    text = re.sub(r'</?[A-Za-z][^>]*>', '', text)
+    return '\n'.join(re.sub(r'[^\S\n]+',' ',line).strip() for line in text.splitlines()).strip()
+
+def proposal_from_rows(rows, bill):
+    number, bid = str(bill.get('number') or ''), str(bill.get('bill_id') or '')
+    candidates = []
+    for row in rows:
+        if not isinstance(row, dict): continue
+        row_no = str(row.get('BILL_NO') or '').strip()
+        row_id = str(row.get('BILL_ID') or '').strip()
+        if row_no and row_no != number: continue
+        if row_id and bid and row_id != bid: continue
+        # 다른 재의요구 기록을 원안에 붙이지 않음. 식별자 없는 응답은 단건, 번호 일치만 허용.
+        if not (bid and row_id == bid) and not (len(rows)==1 and row_no==number and not row_id): continue
+        fields = [(k, plain_proposal(row.get(k))) for k in SUMMARY_FIELDS if isinstance(row.get(k),str)]
+        fields = [(k,t) for k,t in fields if len(t)>=20 and re.search(r'[가-힣]{3,}',t) and not t.startswith(('http://','https://'))]
+        # 명세 변경 시 제목이 포함된 명백한 본문 필드만 안전하게 인식.
+        if not fields:
+            fields = [(str(k),plain_proposal(v)) for k,v in row.items() if isinstance(v,str) and len(v)>35 and re.search(r'제안\s*이유|주요\s*내용',v)]
+        if fields:
+            candidates.append(max(fields,key=lambda x:len(x[1])))
+    if not candidates: return '', ''
+    field, text = max(candidates,key=lambda x:len(x[1]))
+    return text, field
+
+def extract_proposal_summary(text):
+    # 원문 문장을 재작성하지 않으며 조문·수치·권한주체를 임의로 바꾸지 않는다.
+    text = plain_proposal(text)
+    combined = re.search(r'제안\s*이유\s*(?:및|와|과)\s*주요\s*내용',text)
+    if combined: text = text[combined.end():].strip()
+    standalone = re.search(r'(?:^|\n)\s*주요\s*내용\s*[:：]?\s*(?:\n|$)',text)
+    body = text[standalone.end():].strip() if standalone else re.sub(r'^\s*제안\s*이유\s*[:：]?\s*','',text).strip()
+    body = re.sub(r'\n{2,}', '\n',body)
+    chunks = re.split(r'(?<=[.!?])\s+(?=[가-힣A-Za-z「“(])|\n(?=\s*(?:[가-하][.]\s|[0-9]+[.]\s|[ㅇ○●]))',body)
+    chunks = [re.sub(r'\s+',' ',x).strip() for x in chunks if len(x.strip())>=15]
+    if not chunks: return re.sub(r'\s+',' ',body).strip()
+    if standalone:
+        chosen=chunks[:2]
+    else:
+        preferred=[x for x in chunks if re.search(r'^(이에|따라서|그러므로|이를 위해|이러한|이에 따라)|하고자 함|하려는 것임|하려는 것임\.|정하도록 함|신설함|개정하고자',x)]
+        chosen=(preferred[-2:] if preferred else chunks[-1:])
+    return '\n'.join(chosen)
+
+def enrich_proposal_summaries(key, bills, old_bills, ts):
+    prev={str(b.get('number')):b for b in old_bills}
+    tasks=[]
+    checked=datetime.strptime(ts[:16],'%Y-%m-%d %H:%M').replace(tzinfo=KST)
+    for b in bills:
+        old=prev.get(str(b.get('number')), {})
+        if old and str(old.get('bill_id') or '')==str(b.get('bill_id') or ''):
+            for k in SUMMARY_KEYS:
+                if k in old: b[k]=old[k]
+        if b.get('proposal_text') and b.get('proposal_summary_source')==SUMMARY_CODE:
+            continue
+        if not key: continue
+        if not re.fullmatch(r'22\d{5}',str(b.get('number') or '')): continue
+        try:
+            last=datetime.strptime(str(b.get('proposal_summary_attempted_at') or '')[:16],'%Y-%m-%d %H:%M').replace(tzinfo=KST)
+            if checked-last < timedelta(hours=6): continue
+        except ValueError: pass
+        tasks.append(b)
+    def fetch_summary(b):
+        try:
+            rows=assembly_query(key,SUMMARY_CODE,{'BILL_NO':str(b['number'])},100)
+            text,field=proposal_from_rows(rows,b)
+            if not text:
+                return {'proposal_summary_status':'원문 미확인','proposal_summary_attempted_at':ts}
+            summary=extract_proposal_summary(text)
+            if not summary: return {'proposal_summary_status':'원문 미확인','proposal_summary_attempted_at':ts}
+            return {'proposal_text':text,'proposal_summary':summary,'proposal_summary_source':SUMMARY_CODE,
+                    'proposal_summary_field':field,'proposal_summary_checked_at':ts,
+                    'proposal_summary_attempted_at':ts,'proposal_summary_status':'정상'}
+        except Exception as exc:
+            # 인증키나 응답 본문은 로그에 출력하지 않음.
+            print('PROPOSAL SUMMARY ERROR', b.get('number'), type(exc).__name__, file=sys.stderr)
+            return {'proposal_summary_status':'조회 오류','proposal_summary_attempted_at':ts}
+    batch=tasks[:30]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for b,result in zip(batch,pool.map(fetch_summary,batch)): b.update(result)
+    confirmed=sum(bool(b.get('proposal_text') and b.get('proposal_summary_source')==SUMMARY_CODE) for b in bills)
+    errors=sum(b.get('proposal_summary_status')=='조회 오류' for b in bills)
+    return {'status':'정상' if bills and confirmed==len(bills) else '일부 확인' if confirmed else '미확인',
+            'checked_at':ts,'confirmed':confirmed,'total':len(bills),'queries':len(batch),'errors':errors}
+
+
 def main():
     old = json.loads(PATH.read_text(encoding='utf-8')) if PATH.exists() else {}
     ts = now()
-    bills, law = old.get('bills', []), old.get('law')
+    bills = old.get('bills', [])
     sources = dict(old.get('sources', {}))
-    assembly_ok = law_ok = schedule_ok = False
+    assembly_ok = schedule_ok = False
     schedules = old.get('committee_schedules', [])
-    ak, oc = os.getenv('ASSEMBLY_API_KEY', '').strip(), os.getenv('LAW_OC', '').strip()
+    ak = os.getenv('ASSEMBLY_API_KEY', '').strip()
+    sources.pop('law', None)
     coverage = {'details': 0, 'meetings': 0, 'total': len(bills)}
     integrated_ok = False
     reference_stats = {}
@@ -1101,16 +1121,6 @@ def main():
         for b in bills:
             b['url'] = detail_link(b.get('bill_id'), b.get('url'))
             b.update(classify_bill(b))
-    if not oc:
-        sources['law'] = {'status': '인증키 미설정', 'checked_at': ts}
-    else:
-        try:
-            law = get_law(oc)
-            law_ok = True
-            sources['law'] = {'status': '정상', 'checked_at': ts}
-        except Exception as exc:
-            sources['law'] = {'status': '조회 오류', 'checked_at': ts}
-            print('LAW ERROR', type(exc).__name__, str(exc), file=sys.stderr)
     # 국회 통합 의안검색에서 위원장안도 자동 발견.
     # 원안-대안 관계는 해당 API의 직접 참조 식별자가 실제 양쪽 의안에 매칭될 때에만 확정.
     try:
@@ -1128,7 +1138,8 @@ def main():
                                'note':'의원안·정부안·위원회 대안 자동 탐색. 원안-대안은 공식 직접 참조식별자가 있는 경우만 연결. 미확인 관계는 임의 추정하지 않음.'}
     for b in bills:
         b.update(classify_bill(b))
-    events = detect_events(old, bills, law, assembly_ok, law_ok, ts)
+    sources['proposal_summary'] = enrich_proposal_summaries(ak if assembly_ok else '', bills, old.get('bills', []), ts)
+    events = detect_events(old, bills, assembly_ok, ts)
     events.extend(detect_schedule_events(old, schedules, ts, schedule_ok))
     for item in schedules:
         item['agenda_upcoming'] = bool(schedule_ok and meeting_not_past(item, ts) and item.get('agenda_items'))
@@ -1154,17 +1165,17 @@ def main():
     source_detail = {'status': '정상' if coverage['details'] == coverage['total'] and coverage['total'] else '일부 확인' if coverage['details'] else '미확인',
                      'checked_at': ts, **coverage}
     sources['detail'] = source_detail
-    new = {'checked_at': ts, 'bills': bills, 'law': law, 'events': history, 'sources': sources,
+    new = {'checked_at': ts, 'bills': bills, 'events': history, 'sources': sources,
            'committee_schedules': schedules,
            'invalidated_events': invalidated_events,
            'scope': '22대 의원발의법률안 + 국회 통합 의안검색에서 확인된 정부안·위원장 대안. 원안-대안 관계는 공식 API 참조식별자 직접일치 및 기등록 검증 사례만 사용. 관계 미확인 원안은 별도 관리. 공포는 법제처 공식 의안 상세에서 날짜/법률번호 확인 시에만 표시.',
            'automatic_alternative_links': auto_links,
-           'recent_days': 30}
+           'recent_days': 7}
     PATH.parent.mkdir(parents=True, exist_ok=True)
     PATH.write_text(json.dumps(new, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"오감지 변경이력 제외 {len(invalid_events) + len(invalid_new)}건")
     print(f"검증된 원안-대안 공포 연결 {confirmed_links}건")
-    print(f"의안 {len(bills)}건 · 새 변경 {len(events)}건 · 위원회 일정 {len(schedules)}건 · 일정조회 {sources['schedule']['status']} · 국회 {sources['assembly']['status']} · 법제처 {sources['law']['status']}")
+    print(f"의안 {len(bills)}건 · 새 변경 {len(events)}건 · 위원회 일정 {len(schedules)}건 · 일정조회 {sources['schedule']['status']} · 국회 {sources['assembly']['status']} · 제안이유 {sources['proposal_summary']['confirmed']}/{len(bills)}건")
 
 
 if __name__ == '__main__':
