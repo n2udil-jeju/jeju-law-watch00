@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 17:03 KST",
+  "checked_at": "2026-12-07 17:08 KST",
   "bills": [
     {
       "number": "2222797",
@@ -721,8 +721,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 접수",
-      "rank": 45,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -1477,8 +1477,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 접수",
-      "rank": 45,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -1673,8 +1673,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 접수",
-      "rank": 45,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -1911,8 +1911,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 심사",
-      "rank": 57,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -2049,8 +2049,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 심사",
-      "rank": 57,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -2350,8 +2350,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 심사",
-      "rank": 57,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -2460,8 +2460,8 @@
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 심사",
-      "rank": 57,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": ""
@@ -3415,29 +3415,29 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-07 17:03 KST",
+      "checked_at": "2026-12-07 17:08 KST",
       "integrated_additions": 3
     },
     "law": {
       "status": "조회 오류",
-      "checked_at": "2026-12-07 17:03 KST"
+      "checked_at": "2026-12-07 17:08 KST"
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2026-12-07 17:03 KST",
+      "checked_at": "2026-12-07 17:08 KST",
       "queries": 4,
       "count": 5
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2026-12-07 17:03 KST",
+      "checked_at": "2026-12-07 17:08 KST",
       "details": 29,
       "meetings": 26,
       "total": 29
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-07 17:03 KST",
+      "checked_at": "2026-12-07 17:08 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인"
@@ -3459,7 +3459,7 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-07 17:03 KST"
+      "checked_at": "2026-12-07 17:08 KST"
     }
   },
   "committee_schedules": [
@@ -3526,7 +3526,7 @@
         "2221583",
         "2221642"
       ],
-      "agenda_checked_at": "2026-12-07 17:03 KST",
+      "agenda_checked_at": "2026-12-07 17:08 KST",
       "agenda_baseline": [
         {
           "id": "bill:2221583",
@@ -3591,7 +3591,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 17:03 KST",
+      "agenda_checked_at": "2026-12-07 17:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3631,7 +3631,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 17:03 KST",
+      "agenda_checked_at": "2026-12-07 17:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3671,7 +3671,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 17:03 KST",
+      "agenda_checked_at": "2026-12-07 17:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3690,7 +3690,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-07 17:03 KST",
+      "agenda_checked_at": "2026-12-07 17:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
