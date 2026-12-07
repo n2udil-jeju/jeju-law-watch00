@@ -109,7 +109,7 @@ function latestProgress(b){
   }
   return basic(stage,stage.startsWith('접수(')?b.date:'');
 }
-function stageCell(b){const info=latestProgress(b),cell=el('td');cell.append(el('div','',info.label));cell.append(el('div','muted',info.date?'('+info.date+')':'(일자 미확인)'));if(info.result)cell.append(el('div','muted',(stageOf(b)==='소관위 처리'?'소관위 결과: ':stageOf(b)==='법사위 처리'?'법사위 결과: ':'결과: ')+info.result));return cell}
+function stageCell(b){const info=latestProgress(b),cell=el('td','bill-progress');cell.append(el('div','progress-label',info.label));cell.append(el('div','muted progress-date',info.date?'('+info.date+')':'(일자 미확인)'));if(info.result)cell.append(el('div','muted',(stageOf(b)==='소관위 처리'?'소관위 결과: ':stageOf(b)==='법사위 처리'?'법사위 결과: ':'결과: ')+info.result));return cell}
 function displaySort(a,b){return Number(Boolean(updateForBill(b)))-Number(Boolean(updateForBill(a)))||latestProgress(b).date.localeCompare(latestProgress(a).date)||String(b.date||'').localeCompare(String(a.date||''))||String(b.number||'').localeCompare(String(a.number||''))}
 // 의안 원문 링크는 국회의 *개별 의안* 상세 URL임을 확인한 경우에만 제공합니다.
 const validBillId=id=>/^(?:PRC_[A-Za-z0-9]{12,64}|[0-9]{4,15})$/.test(String(id||''));
@@ -158,12 +158,35 @@ function appendDetails(tr,b){const more=el('tr','detail-row');const cell=el('td'
   if(rel.length){panel.append(el('h4','','공개 의사일정 내 해당 의안'));
     rel.forEach(s=>{const line=el('div','meeting-line');line.append(el('p','',`${fmtDate(s.date)} ${s.time||''} · ${s.committee} · ${s.title} · ${agendaTimeLabel(s)}`));addLink(line,s.url,'국회 의사일정 원문 ↗');panel.append(line)});}
   appendBillLink(panel,b,'국회 의안 상세페이지 열기 (원문·검토보고서 확인) ↗');cell.append(panel);more.append(cell);tr.after(more);return more}
-function billTable(rows){const wrap=el('div','table-scroll');const tbl=el('table');const thead=el('thead');const thr=el('tr');['의안번호 / 제안자','법률안명 / 주요내용','최신 단계','국회 처리결과','세부 경과'].forEach(k=>thr.append(el('th','',k)));thead.append(thr);tbl.append(thead);const tbody=el('tbody');rows.sort(displaySort).forEach(b=>{const tr=el('tr');const numCell=el('td','num');appendBillLink(numCell,b,b.number||'—');numCell.append(el('div','muted',b.proposer||'제안자 미확인'));numCell.append(el('div','muted',fmtDate(b.date)));tr.append(numCell);const nameCell=el('td');const upd=updateForBill(b);if(upd)tr.classList.add('new-bill');
+
+function installBillTableLayout(){
+  const style=el('style');style.id='bill-table-layout-v2';style.textContent=`
+    #legislation .table-scroll{max-width:100%;overflow-x:auto;}
+    #legislation table.bill-layout{width:100%;min-width:920px;table-layout:fixed;border-collapse:collapse;}
+    #legislation .bill-layout col.col-number{width:142px;}
+    #legislation .bill-layout col.col-progress{width:136px;}
+    #legislation .bill-layout col.col-status{width:116px;}
+    #legislation .bill-layout col.col-actions{width:148px;}
+    #legislation .bill-layout th,#legislation .bill-layout td{box-sizing:border-box;padding-left:10px;padding-right:10px;vertical-align:top;}
+    #legislation .bill-layout th{white-space:nowrap;word-break:keep-all;overflow-wrap:normal;}
+    #legislation .bill-layout .bill-progress,#legislation .bill-layout .bill-status,#legislation .bill-layout .bill-actions{word-break:keep-all;overflow-wrap:normal;}
+    #legislation .bill-layout .bill-progress .progress-date,#legislation .bill-layout .bill-status,#legislation .bill-layout .bill-actions button{white-space:nowrap;}
+    #legislation .bill-layout .bill-progress .progress-label{word-break:keep-all;overflow-wrap:normal;}
+    #legislation .bill-layout .bill-actions a{white-space:normal;word-break:keep-all;overflow-wrap:normal;}
+    #legislation .bill-layout .num .muted{white-space:normal;word-break:keep-all;overflow-wrap:normal;}
+    #legislation .bill-layout .bill-content{word-break:keep-all;overflow-wrap:break-word;}
+    #legislation .bill-layout .bill-content p{font-weight:400;line-height:1.6;}
+    #legislation .bill-layout .bill-content details{font-weight:400;}
+    #legislation .bill-layout .bill-content details p{white-space:pre-wrap;overflow-wrap:anywhere;}
+  `;document.head.append(style);
+}
+
+function billTable(rows){const wrap=el('div','table-scroll');const tbl=el('table','bill-layout');const cols=el('colgroup');['col-number','col-content','col-progress','col-status','col-actions'].forEach(c=>cols.append(el('col',c)));tbl.append(cols);const thead=el('thead');const thr=el('tr');['의안번호 / 제안자','법률안명 / 주요내용','최신 단계','국회 처리결과','세부 경과'].forEach(k=>thr.append(el('th','',k)));thead.append(thr);tbl.append(thead);const tbody=el('tbody');rows.sort(displaySort).forEach(b=>{const tr=el('tr');const numCell=el('td','num');appendBillLink(numCell,b,b.number||'—');numCell.append(el('div','muted',b.proposer||'제안자 미확인'));numCell.append(el('div','muted',fmtDate(b.date)));tr.append(numCell);const nameCell=el('td','bill-content');const upd=updateForBill(b);if(upd)tr.classList.add('new-bill');
   const strong=el('strong','bill-title');appendBillLink(strong,b,b.title||'—');nameCell.append(strong);
   if(upd){nameCell.append(el('span','new-mark','NEW'));nameCell.append(el('div','bill-update',billUpdateLabel(upd,b)));}nameCell.append(el('div','muted',`${proposerType(b)==='government'?'정부제출':proposerType(b)==='committee'?'위원회 제안':'의원발의'}${b.committee?' · '+b.committee:''}`));addSummary(nameCell,b);
   if(b.related_alternative?.number){const linked=b.related_alternative;const published=Boolean(linked.promulgation_date&&linked.law_number);const info=el('div','alt-inline',published?`대안 ${linked.number}호 → 법률 제${linked.law_number}호 · ${fmtDate(linked.promulgation_date)} 공포`:`관련 대안 ${linked.number}호 확인 · 공포 여부 확인 중`);nameCell.append(info)}
   if(b.official_alternative&&b.law_number){nameCell.append(el('div','alt-inline',`위원회 대안 · 법률 제${b.law_number}호 공포`))}
-  tr.append(nameCell);tr.append(stageCell(b));tr.append(el('td','',b.status||'미확인'));const td=el('td');const button=el('button','details-btn','경과 보기 +');button.type='button';button.setAttribute('aria-expanded','false');button.addEventListener('click',()=>{const on=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!on));button.textContent=on?'경과 보기 +':'접기 −';if(on){if(tr.nextElementSibling?.classList.contains('detail-row'))tr.nextElementSibling.remove()}else appendDetails(tr,b)});td.append(button);td.append(el('div','link-gap'));appendBillLink(td,b,'의안·공포 상세정보 ↗');tr.append(td);tbody.append(tr)});tbl.append(tbody);wrap.append(tbl);return wrap}
+  tr.append(nameCell);tr.append(stageCell(b));tr.append(el('td','bill-status',b.status||'미확인'));const td=el('td','bill-actions');const button=el('button','details-btn','경과 보기 +');button.type='button';button.setAttribute('aria-expanded','false');button.addEventListener('click',()=>{const on=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!on));button.textContent=on?'경과 보기 +':'접기 −';if(on){if(tr.nextElementSibling?.classList.contains('detail-row'))tr.nextElementSibling.remove()}else appendDetails(tr,b)});td.append(button);td.append(el('div','link-gap'));appendBillLink(td,b,'의안·공포 상세정보 ↗');tr.append(td);tbody.append(tr)});tbl.append(tbody);wrap.append(tbl);return wrap}
 function stageCard(label,rows){const section=el('section','stage-card');const head=el('div','stage-head');head.append(el('h4','',label));head.append(el('span','pill',rows.length+'건'));section.append(head);section.append(billTable(rows));return section}
 function showBills(){
   const term=$('search').value.trim().toLowerCase(),stage=$('stage').value,
@@ -204,15 +227,33 @@ const reviewedBillSummaries={
  '2221583':{text:'도의회 정책연구위원 정원 상한을 최대 21명에서 도의원 정수 범위로 조정하고, 정원·배치·운용을 도조례로 정하도록 함(안 제39조).',source:'https://xn--3e0b028bwsl.kr/bills/2221583'},
  '2221642':{text:'도의회 정책연구위원 수를 최대 21명에서 도의원 정수 범위 내 도조례로 정하도록 개선(안 제39조제1항·제3항).',source:'https://xn--3e0b028bwsl.kr/bills/2221642'}
 };
+
+// summary-display-v2: retain the original and only polish the displayed summary.
+const conciseVerifiedSummaries={
+  '2217447':{anchors:['고양부삼성사재단','지방세','제257조의4'],text:'고양부삼성사재단 설립·운영 및 지방세 감면 근거 마련(안 제257조의4 신설).'},
+  '2213827':{anchors:['광고의뢰','홍보매체','한국언론진흥재단','제265조의2'],text:'문화체육관광부장관의 도내 공공기관 광고의뢰·홍보매체 선정 권한을 제주도로 이양하고, 재단 설립을 통해 광고업무 위탁기관 선택권 확대(안 제265조의2 신설).'},
+  '2213781':{anchors:['공공시행자','미준공','신규 투자자','제406조'],text:'공공시행자에 한해 예외적으로 도내 미준공 부지의 신규 투자자 대상 매각·임대 허용(안 제406조제3항·제4항).'},
+  '2210719':{anchors:['수산업법','수산자원관리법','어업자원보호법','제289조','제292조'],text:'「수산업법」 제60조제1항·「수산자원관리법」 제15조제1항·「어업자원보호법」 제2조에 따른 장관 권한을 도지사에게 이양하고, 앞의 두 법률 해당 조 제2항의 대통령령 위임사항을 도조례로 규정(안 제289조·제292조).'}
+};
+function conciseSummary(b){
+  const raw=String(b.proposal_summary||'').trim();
+  const source=String(b.proposal_text||raw).replace(/\s/g,'');
+  const verified=conciseVerifiedSummaries[String(b.number)];
+  if(verified&&verified.anchors.every(a=>source.includes(a.replace(/\s/g,''))))return {text:verified.text,reviewed:true};
+  // Remove only discourse connectors, not conditions, qualifications or legal references.
+  const text=raw.split(/\n+/).map(line=>line.trim().replace(/^(?:(?:이에\s*따라|이에|따라서|그러므로|그리하여|또한|아울러|한편|이를\s*위해|이를\s*위하여)[,，]?\s+)+/u,'')).filter(Boolean).join('\n');
+  return {text:text||raw,reviewed:false};
+}
+
 function billSummaryInfo(b){
   if(!b)return null;
   // 공식 수집 요약은 별도 수집기에서 출처와 함께 제공하는 경우에만 사용.
-  if(typeof b.proposal_summary==='string'&&b.proposal_summary.trim()&&b.proposal_summary_source==='BPMBILLSUMMARY')return {text:b.proposal_summary.trim(),automatic:true,original:b.proposal_text||''};
+  if(typeof b.proposal_summary==='string'&&b.proposal_summary.trim()&&b.proposal_summary_source==='BPMBILLSUMMARY')return {...conciseSummary(b),automatic:true,original:b.proposal_text||''};
   return reviewedBillSummaries[String(b.number)]||null;
 }
 function addSummary(parent,b){const info=billSummaryInfo(b);if(!info){parent.append(el('p','fine','주요내용 '+(b?.proposal_summary_status==='조회 오류'?'조회 오류 · 재확인 예정':b?.proposal_summary_status==='원문 미확인'?'공식 원문 미확인':'수집 대기')+' · 의안 상세에서 확인'));return;}
   const p=el('p','');p.append(el('strong','','주요내용: '));p.append(document.createTextNode(info.text));p.style.whiteSpace='pre-line';parent.append(p);
-  if(info.automatic){parent.append(el('p','fine','국회 제안이유 원문 기반 자동 발췌 · 일부 내용 생략 가능'));if(info.original){const details=el('details','');details.append(el('summary','','제안이유 및 주요내용 원문 보기'));const text=el('p','fine',info.original);text.style.whiteSpace='pre-wrap';details.append(text);parent.append(details);}}
+  if(info.automatic){parent.append(el('p','fine',info.reviewed?'국회 제안이유 원문 기반 요약':'국회 제안이유 원문 기반 자동 발췌 · 일부 내용 생략 가능'));if(info.original){const details=el('details','');details.append(el('summary','','제안이유 및 주요내용 원문 보기'));const text=el('p','fine',info.original);text.style.whiteSpace='pre-wrap';details.append(text);parent.append(details);}}
   else {const note=el('p','fine','제안이유 공개 재게시 자료 기반 수동 요약 · ');const a=el('a','soft-link','요약 근거 ↗');a.href=info.source;a.target='_blank';a.rel='noopener noreferrer';note.append(a);parent.append(note);}
 }
 function eventNumber(v){const n=String(v.number||'');return /^\d{7}$/.test(n)?n:'';}
@@ -291,4 +332,5 @@ async function init(){try{const response=await fetch('data/monitor.json?ts='+Dat
   const opts=[...new Set(bills.map(stageOf))].sort();opts.forEach(x=>{const option=el('option','',x);option.value=x;$('stage').append(option)});
   if(Date.now()>=Date.parse('2028-05-30T00:00:00+09:00')){$('term-note').textContent='제22대 국회 임기가 종료되었습니다. 미처리 의안의 임기만료폐기 여부는 국회 공식 처리결과가 확인될 때만 반영합니다.';}
   $('search').addEventListener('input',showBills);$('stage').addEventListener('change',showBills);$('proposer-type').addEventListener('change',showBills);$('completed-range').addEventListener('change',showBills);for(const opt of $('recent-period').options)opt.defaultSelected=(opt.value==='7');$('recent-period').value='7';$('recent-period').addEventListener('change',showEvents);showBills();showEvents();showCommitteeSchedules();showAgenda()}catch(err){$('notice').textContent='사이트 데이터 파일을 읽지 못했습니다. GitHub Actions 배포 상태를 확인하세요.';$('notice').className='notice warn';}}
+installBillTableLayout();
 init();
