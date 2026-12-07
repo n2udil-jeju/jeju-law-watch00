@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08 05:14 KST",
+  "checked_at": "2026-12-08 06:16 KST",
   "bills": [
     {
       "number": "2222797",
@@ -1440,6 +1440,20 @@
           "committee_type": "소관위원회",
           "date": "2026-03-19",
           "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "제안설명",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
           "result": "검토보고",
           "url": ""
         },
@@ -1455,20 +1469,6 @@
           "date": "2026-03-19",
           "name": "제433회 국회(임시회) 제4차 전체회의",
           "result": "소위회부",
-          "url": ""
-        },
-        {
-          "committee_type": "소관위원회",
-          "date": "2026-03-19",
-          "name": "제433회 국회(임시회) 제4차 전체회의",
-          "result": "상정",
-          "url": ""
-        },
-        {
-          "committee_type": "소관위원회",
-          "date": "2026-03-19",
-          "name": "제433회 국회(임시회) 제4차 전체회의",
-          "result": "제안설명",
           "url": ""
         },
         {
@@ -3650,25 +3650,25 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-08 05:14 KST",
+      "checked_at": "2026-12-08 06:16 KST",
       "integrated_additions": 3
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2026-12-08 05:14 KST",
+      "checked_at": "2026-12-08 06:16 KST",
       "queries": 4,
       "count": 7
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2026-12-08 05:14 KST",
+      "checked_at": "2026-12-08 06:16 KST",
       "details": 29,
       "meetings": 26,
       "total": 29
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-08 05:14 KST",
+      "checked_at": "2026-12-08 06:16 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인"
@@ -3690,11 +3690,11 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-08 05:14 KST"
+      "checked_at": "2026-12-08 06:16 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2026-12-08 05:14 KST",
+      "checked_at": "2026-12-08 06:16 KST",
       "confirmed": 29,
       "total": 29,
       "queries": 0,
@@ -3765,7 +3765,7 @@
         "2221583",
         "2221642"
       ],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [
         {
           "id": "bill:2221583",
@@ -3830,7 +3830,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3870,7 +3870,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3910,7 +3910,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3929,7 +3929,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3957,7 +3957,7 @@
         }
       ],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [
         {
           "id": "name:제주특별자치도설치및국제자유도시조성을위한특별법일부개정법률안(대안)(위원장)",
@@ -4006,7 +4006,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-08 05:14 KST",
+      "agenda_checked_at": "2026-12-08 06:16 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
