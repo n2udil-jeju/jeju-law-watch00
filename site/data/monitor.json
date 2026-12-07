@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 14:30 KST",
+  "checked_at": "2026-12-07 16:20 KST",
   "bills": [
     {
       "number": "2222797",
@@ -2609,1041 +2609,12 @@
   "law": null,
   "events": [
     {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
-      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
-      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
-      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221642",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
-      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 소위심사보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
-      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
-      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
-      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2221583",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
-      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 소위심사보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2220553",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2220553",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2220553",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2219514",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2219514",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2219514",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
-      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218559",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218430",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
-      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
-      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2M6Y0Z4N1O7K2D0V0H3F4A6H3K4E6"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218132",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218132",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218132",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218132",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217447",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2C6A0B3Z0X4Y1G3G3E1G0E3E1C5D3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217410",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217410",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217410",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217324",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217324",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217324",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217324",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
-      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2217211",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제8차 소위회의",
-      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제8차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216750",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216750",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216750",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216750",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
-      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
-      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
-      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
-      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
-      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2216064",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2214954",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
-      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2214954",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
-      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2214954",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
-      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2214954",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
-      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 소위회부",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
-      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제8차 소위회의",
-      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제8차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213827",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213814",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213814",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213814",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213781",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2I5J1I0I2G7H1F0N0O6M5N4L9L8K2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2211840",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
-      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2211840",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2211840",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2211840",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
-      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2209705",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
-      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207389",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
-      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
-      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2207167",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2203108",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2203108",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2203108",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2203108",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2203108",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
-      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2200931",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
-      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2200931",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
-      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2200931",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
-      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2200931",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
-      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 14:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 검토보고",
-      "detected": "2026-12-07 06:59 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 대체토론",
-      "detected": "2026-12-07 06:59 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 상정",
-      "detected": "2026-12-07 06:59 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2213920",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
-      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 제안설명",
-      "detected": "2026-12-07 06:59 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9"
-    },
-    {
       "kind": "위원회 일정 신규",
       "number": "",
       "schedule_id": "915d2abe6ac94b9adbf1f506",
       "title": "행정안전위원회 법안심사소위원회 일정",
       "message": "행정안전위원회 · 법안심사소위원회 · 2026-12-07 10:00 · 법안심사제1소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-04 19:20 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3654,28 +2625,7 @@
       "schedule_id": "93350bc74cd3285b4cf9cc55",
       "title": "행정안전위원회 위원회 전체회의 일정",
       "message": "행정안전위원회 · 위원회 전체회의 · 2026-12-07 10:00 · 법안심사제1소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-04 19:20 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3686,28 +2636,7 @@
       "schedule_id": "911acf0b711cd511b74031b8",
       "title": "행정안전위원회 법안심사소위원회 일정",
       "message": "행정안전위원회 · 법안심사소위원회 · 2026-12-07 10:00 · 법안심사제2소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-04 17:54 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3718,28 +2647,7 @@
       "schedule_id": "a0434d162d3b1e5965f4eb0a",
       "title": "행정안전위원회 위원회 전체회의 일정",
       "message": "행정안전위원회 · 위원회 전체회의 · 2026-12-07 10:00 · 법안심사제2소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-04 17:54 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3781,7 +2689,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 상정",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "심사결과 신규 확인",
@@ -3790,7 +2699,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 소위심사보고",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "심사결과 신규 확인",
@@ -3799,7 +2709,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 의결",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "심사단계 변경",
@@ -3816,7 +2727,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 상정",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "심사결과 신규 확인",
@@ -3825,7 +2737,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 소위심사보고",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "심사결과 신규 확인",
@@ -3834,7 +2747,8 @@
       "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
       "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 공식 심사결과: 의결",
       "detected": "2026-12-03 07:08 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "event_date": "2026-12-02"
     },
     {
       "kind": "위원회 일정 신규",
@@ -3842,28 +2756,7 @@
       "schedule_id": "5e76d2193d9a4b2f26ed62e2",
       "title": "행정안전위원회 법안심사소위원회 일정",
       "message": "행정안전위원회 · 법안심사소위원회 · 2026-12-03 10:00 · 법안심사제1소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-02 17:54 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3874,28 +2767,7 @@
       "schedule_id": "550071b25aeb72de7fa714e9",
       "title": "행정안전위원회 위원회 전체회의 일정",
       "message": "행정안전위원회 · 위원회 전체회의 · 2026-12-03 10:00 · 법안심사제1소위원회 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-02 17:54 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
@@ -3906,112 +2778,10 @@
       "schedule_id": "ed65fe0e3c7c39c9e87e65ad",
       "title": "행정안전위원회 위원회 전체회의 일정",
       "message": "행정안전위원회 · 위원회 전체회의 · 2026-12-02 10:00 · 전체회의 · 해당 의안 심사안건 포함 여부 미확인",
-      "related_bill_numbers": [
-        "2200931",
-        "2202231",
-        "2203108",
-        "2207167",
-        "2209705",
-        "2210719",
-        "2213781",
-        "2213827",
-        "2214954",
-        "2216750",
-        "2217324",
-        "2217447",
-        "2218132",
-        "2219514",
-        "2220553",
-        "2220630",
-        "2221583",
-        "2221642",
-        "2222555",
-        "2222797"
-      ],
+      "related_bill_numbers": [],
       "confirmed_bill_numbers": [],
       "detected": "2026-12-01 16:38 KST",
       "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2218559",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
-      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
-      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 상정 → 의결",
-      "detected": "2026-12-01 07:14 KST",
-      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 상정",
-      "detected": "2026-12-01 07:14 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 검토보고",
-      "detected": "2026-12-01 07:14 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 대체토론",
-      "detected": "2026-12-01 07:14 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2202231",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
-      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 소위회부",
-      "detected": "2026-12-01 07:14 KST",
-      "url": ""
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 상정",
-      "detected": "2026-11-30 06:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 제안설명",
-      "detected": "2026-11-30 06:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 대체토론",
-      "detected": "2026-11-30 06:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
-    },
-    {
-      "kind": "심사결과 변경",
-      "number": "2210719",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
-      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 소위회부",
-      "detected": "2026-11-30 06:30 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4020,7 +2790,9 @@
       "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
       "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2025-08-26"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4029,7 +2801,9 @@
       "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
       "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 축조심사",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2025-08-26"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4038,7 +2812,9 @@
       "meeting_key": "소관위원회|2025-11-20|제429회 국회(정기회) 제3차 소위회의",
       "message": "2025-11-20 · 소관위원회 · 제429회 국회(정기회) 제3차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2025-11-20"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4047,7 +2823,9 @@
       "meeting_key": "소관위원회|2026-03-11|제433회 국회(임시회) 제1차 소위회의",
       "message": "2026-03-11 · 소관위원회 · 제433회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-11"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4056,7 +2834,9 @@
       "meeting_key": "소관위원회|2026-03-16|제433회 국회(임시회) 제2차 소위회의",
       "message": "2026-03-16 · 소관위원회 · 제433회 국회(임시회) 제2차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-16"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4065,7 +2845,9 @@
       "meeting_key": "소관위원회|2026-03-17|제433회 국회(임시회) 제3차 소위회의",
       "message": "2026-03-17 · 소관위원회 · 제433회 국회(임시회) 제3차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-17"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4074,7 +2856,9 @@
       "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
       "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-24"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4083,7 +2867,9 @@
       "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
       "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 공식 심사결과: 축조심사",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-24"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4092,7 +2878,9 @@
       "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
       "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 공식 심사결과: 의결",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-24"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4101,7 +2889,9 @@
       "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
       "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-26"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4110,7 +2900,9 @@
       "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
       "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 공식 심사결과: 의결",
       "detected": "2026-11-27 21:45 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "new_eligible": false,
+      "event_date": "2026-03-26"
     },
     {
       "kind": "심사단계 변경",
@@ -4127,7 +2919,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4136,7 +2930,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 제안설명",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4145,7 +2941,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 검토보고",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4154,7 +2952,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 대체토론",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4163,7 +2963,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 소위회부",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4172,7 +2974,9 @@
       "meeting_key": "소관위원회|2025-07-08|제427회 국회(임시회) 제1차 소위회의",
       "message": "2025-07-08 · 소관위원회 · 제427회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-07-08"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4181,7 +2985,9 @@
       "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
       "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-08-26"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4190,7 +2996,9 @@
       "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
       "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 축조심사",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2025-08-26"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4199,7 +3007,9 @@
       "meeting_key": "소관위원회|2026-03-11|제433회 국회(임시회) 제1차 소위회의",
       "message": "2026-03-11 · 소관위원회 · 제433회 국회(임시회) 제1차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2026-03-11"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4208,7 +3018,9 @@
       "meeting_key": "소관위원회|2026-03-16|제433회 국회(임시회) 제2차 소위회의",
       "message": "2026-03-16 · 소관위원회 · 제433회 국회(임시회) 제2차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2026-03-16"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4217,7 +3029,9 @@
       "meeting_key": "소관위원회|2026-03-17|제433회 국회(임시회) 제3차 소위회의",
       "message": "2026-03-17 · 소관위원회 · 제433회 국회(임시회) 제3차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2026-03-17"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4226,7 +3040,9 @@
       "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
       "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 공식 심사결과: 상정",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2026-03-24"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4235,7 +3051,9 @@
       "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
       "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 공식 심사결과: 축조심사",
       "detected": "2026-11-27 13:46 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "new_eligible": false,
+      "event_date": "2026-03-24"
     },
     {
       "kind": "심사단계 변경",
@@ -4263,7 +3081,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 상정",
       "detected": "2026-11-26 16:29 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4272,7 +3092,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 제안설명",
       "detected": "2026-11-26 16:29 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4281,7 +3103,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 검토보고",
       "detected": "2026-11-26 16:29 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4290,7 +3114,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 대체토론",
       "detected": "2026-11-26 16:29 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "기존 회의기록 편입",
@@ -4299,7 +3125,9 @@
       "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
       "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 공식 심사결과: 소위회부",
       "detected": "2026-11-26 16:29 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "new_eligible": false,
+      "event_date": "2025-07-01"
     },
     {
       "kind": "회의정보 변경",
@@ -4307,7 +3135,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2025-11-20 · 제429회 국회(정기회) 제3차 소위회의 · 상정",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2025-11-20",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4315,7 +3145,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-03-11 · 제433회 국회(임시회) 제1차 소위회의 · 상정",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2026-03-11",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4323,7 +3155,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-03-16 · 제433회 국회(임시회) 제2차 소위회의 · 상정",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2026-03-16",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4331,7 +3165,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-03-17 · 제433회 국회(임시회) 제3차 소위회의 · 상정",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2026-03-17",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4339,7 +3175,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-03-24 · 제433회 국회(임시회) 제4차 소위회의 · 상정",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2026-03-24",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4347,7 +3185,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-03-24 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사",
       "detected": "2026-11-23 04:00 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "event_date": "2026-03-24",
+      "new_eligible": false
     },
     {
       "kind": "심사단계 변경",
@@ -4363,7 +3203,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-08-24 · 제438회 국회(임시회) 제1차 전체회의 · 상정",
       "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "event_date": "2026-08-24",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4371,7 +3213,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-08-24 · 제438회 국회(임시회) 제1차 전체회의 · 제안설명",
       "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "event_date": "2026-08-24",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4379,7 +3223,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-08-24 · 제438회 국회(임시회) 제1차 전체회의 · 검토보고",
       "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "event_date": "2026-08-24",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4387,7 +3233,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-08-24 · 제438회 국회(임시회) 제1차 전체회의 · 대체토론",
       "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "event_date": "2026-08-24",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4395,7 +3243,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2026-08-24 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부",
       "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "event_date": "2026-08-24",
+      "new_eligible": false
     },
     {
       "kind": "심사단계 변경",
@@ -4411,7 +3261,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2025-07-01 · 제426회 국회(임시회) 제2차 전체회의 · 대체토론",
       "detected": "2026-11-19 06:37 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "event_date": "2025-07-01",
+      "new_eligible": false
     },
     {
       "kind": "회의정보 변경",
@@ -4419,7 +3271,9 @@
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
       "message": "2025-07-01 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부",
       "detected": "2026-11-19 06:37 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8"
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "event_date": "2025-07-01",
+      "new_eligible": false
     },
     {
       "kind": "신규 의안",
@@ -4561,29 +3415,29 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-07 14:30 KST",
+      "checked_at": "2026-12-07 16:20 KST",
       "integrated_additions": 3
     },
     "law": {
       "status": "조회 오류",
-      "checked_at": "2026-12-07 14:30 KST"
+      "checked_at": "2026-12-07 16:20 KST"
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2026-12-07 14:30 KST",
+      "checked_at": "2026-12-07 16:20 KST",
       "queries": 4,
       "count": 5
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2026-12-07 14:30 KST",
+      "checked_at": "2026-12-07 16:20 KST",
       "details": 29,
       "meetings": 26,
       "total": 29
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-07 14:30 KST",
+      "checked_at": "2026-12-07 16:20 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인"
@@ -4605,7 +3459,7 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-07 14:30 KST"
+      "checked_at": "2026-12-07 16:20 KST"
     }
   },
   "committee_schedules": [
@@ -4618,7 +3472,7 @@
       "title": "전체회의",
       "session": "제439회국회(정기회)",
       "degree": "13",
-      "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=001&cmtSchSn=10121614",
       "related_bill_numbers": [
         "2200931",
         "2202231",
@@ -4641,7 +3495,66 @@
         "2222555",
         "2222797"
       ],
-      "confirmed_bill_numbers": []
+      "agenda_status": "제주특별법 안건 확인",
+      "agenda_items": [
+        {
+          "id": "bill:2221583",
+          "number": "2221583",
+          "order": "31",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(김성범의원 대표발의)",
+          "proposer": "김성범의원 대표발의",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
+        },
+        {
+          "id": "bill:2221642",
+          "number": "2221642",
+          "order": "32",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(문대림의원 대표발의)",
+          "proposer": "문대림의원 대표발의",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
+        },
+        {
+          "id": "name:제주특별자치도설치및국제자유도시조성을위한특별법일부개정법률안(대안)(위원장)",
+          "number": "",
+          "order": "33",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)(위원장)",
+          "proposer": "위원장",
+          "url": ""
+        }
+      ],
+      "confirmed_bill_numbers": [
+        "2221583",
+        "2221642"
+      ],
+      "agenda_checked_at": "2026-12-07 16:20 KST",
+      "agenda_baseline": [
+        {
+          "id": "bill:2221583",
+          "number": "2221583",
+          "order": "31",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(김성범의원 대표발의)",
+          "proposer": "김성범의원 대표발의",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0"
+        },
+        {
+          "id": "bill:2221642",
+          "number": "2221642",
+          "order": "32",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(문대림의원 대표발의)",
+          "proposer": "문대림의원 대표발의",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7"
+        },
+        {
+          "id": "name:제주특별자치도설치및국제자유도시조성을위한특별법일부개정법률안(대안)(위원장)",
+          "number": "",
+          "order": "33",
+          "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)(위원장)",
+          "proposer": "위원장",
+          "url": ""
+        }
+      ],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
     },
     {
       "id": "5e76d2193d9a4b2f26ed62e2",
@@ -4652,7 +3565,7 @@
       "title": "법안심사제1소위원회",
       "session": "제439회국회(정기회)",
       "degree": "5",
-      "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121622",
       "related_bill_numbers": [
         "2200931",
         "2202231",
@@ -4675,7 +3588,13 @@
         "2222555",
         "2222797"
       ],
-      "confirmed_bill_numbers": []
+      "agenda_status": "공개 안건 중 제주특별법 없음",
+      "agenda_items": [],
+      "confirmed_bill_numbers": [],
+      "agenda_checked_at": "2026-12-07 16:20 KST",
+      "agenda_baseline": [],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
     },
     {
       "id": "915d2abe6ac94b9adbf1f506",
@@ -4686,7 +3605,7 @@
       "title": "법안심사제1소위원회",
       "session": "제439회국회(정기회)",
       "degree": "6",
-      "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121635",
       "related_bill_numbers": [
         "2200931",
         "2202231",
@@ -4709,7 +3628,13 @@
         "2222555",
         "2222797"
       ],
-      "confirmed_bill_numbers": []
+      "agenda_status": "공개 안건 중 제주특별법 없음",
+      "agenda_items": [],
+      "confirmed_bill_numbers": [],
+      "agenda_checked_at": "2026-12-07 16:20 KST",
+      "agenda_baseline": [],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
     },
     {
       "id": "911acf0b711cd511b74031b8",
@@ -4720,7 +3645,7 @@
       "title": "법안심사제2소위원회",
       "session": "제439회국회(정기회)",
       "degree": "2",
-      "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7",
+      "url": "https://adminhom.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121633",
       "related_bill_numbers": [
         "2200931",
         "2202231",
@@ -4743,7 +3668,13 @@
         "2222555",
         "2222797"
       ],
-      "confirmed_bill_numbers": []
+      "agenda_status": "공개 안건 중 제주특별법 없음",
+      "agenda_items": [],
+      "confirmed_bill_numbers": [],
+      "agenda_checked_at": "2026-12-07 16:20 KST",
+      "agenda_baseline": [],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
     },
     {
       "id": "926da856ccb24d6d41f2944a",
@@ -4754,9 +3685,1227 @@
       "title": "법안심사제1소위원회",
       "session": "제439회국회(정기회)",
       "degree": "7",
-      "url": "https://www.assembly.go.kr/portal/main/main.do#anchor7",
+      "url": "https://legislation.na.go.kr/cmmit/schl/cmitSchl/view.do?menuNo=2000048&cmtCnclDivCd=002&cmtSchSn=10121631",
       "related_bill_numbers": [],
-      "confirmed_bill_numbers": []
+      "agenda_status": "공개 안건 중 제주특별법 없음",
+      "agenda_items": [],
+      "confirmed_bill_numbers": [],
+      "agenda_checked_at": "2026-12-07 16:20 KST",
+      "agenda_baseline": [],
+      "agenda_upcoming": false,
+      "agenda_fresh": true
+    }
+  ],
+  "invalidated_events": [
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
+      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
+      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
+      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221642",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
+      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 소위심사보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q9O0P9N1O7K3K4I2H9H3G2G7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
+      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-17|제439회 국회(정기회) 제3차 소위회의",
+      "message": "2026-11-17 · 소관위원회 · 제439회 국회(정기회) 제3차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
+      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2221583",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
+      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 의결 → 소위심사보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2F6G0E9F1D6E1M9K4K2J4K3I5I3R0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2220553",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2220553",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2220553",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G6G0E8D0D3L1M6K3L1J4I6I5Q4R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2219514",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2219514",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2219514",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-11-16|제439회 국회(정기회) 제11차 전체회의",
+      "message": "2026-11-16 · 소관위원회 · 제439회 국회(정기회) 제11차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2S6R0Z6A2Z5X1V3E1D3D1C7A7X3V2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218559",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218430",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2M6Y0Z4N1O7K2D0V0H3F4A6H3K4E6",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217447",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2C6A0B3Z0X4Y1G3G3E1G0E3E1C5D3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제8차 소위회의",
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제8차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216750",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216750",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216750",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216750",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2R6P0Q1O3P0N1O5W4W7U0V8T7S2S7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
+      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
+      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
+      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-10|제433회 국회(임시회) 제1차 전체회의",
+      "message": "2026-03-10 · 소관위원회 · 제433회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2216064",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Z2H6I0G1H1F2E1E5M4M0L5M2K4K6I8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2214954",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
+      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2214954",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
+      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2214954",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
+      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2214954",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-02-05|제432회 국회(임시회) 제1차 전체회의",
+      "message": "2026-02-05 · 소관위원회 · 제432회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_U2U5C1B1C2A4A1Y5Z1H2I1G7H8F2F4",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 소위회부",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 제안설명 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제8차 소위회의",
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제8차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213827",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_I2J5H0H8G2H9C1B4B1Z5A0Y0H9H3F9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213814",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213814",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213814",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2R5R0Z8A2Y9Z1Y4W1W4E2F2D3C4C7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213781",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2I5J1I0I2G7H1F0N0O6M5N4L9L8K2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2211840",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
+      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2211840",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2211840",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2211840",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_H2G5G0E7F0D8E1M0M4K7J2K9I5I0R5",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
+      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2209705",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_J2H4I0G7H1F6F0O9M4M0L1L8K8K8S8",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
+      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 의결 → 축조심사",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207389",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 의결 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2U4C1A2B1Z9A1Y6Z1G4F5G4E7F6D9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-07-01|제426회 국회(임시회) 제2차 전체회의",
+      "message": "2025-07-01 · 소관위원회 · 제426회 국회(임시회) 제2차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-26|제428회 국회(임시회) 제1차 소위회의",
+      "message": "2025-08-26 · 소관위원회 · 제428회 국회(임시회) 제1차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2207167",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z4X1Y2W1X9V1D6E1C6C3B0C9A6A7",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2203108",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2203108",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2203108",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2203108",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2203108",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 축조심사 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2F4E0M8M1L6M0K9K5I4R0R7P1Q8O2",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2200931",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
+      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2200931",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
+      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2200931",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
+      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2200931",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-09-02|제418회 국회(정기회) 제1차 전체회의",
+      "message": "2024-09-02 · 소관위원회 · 제418회 국회(정기회) 제1차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 14:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_T2S4P0Y6X1W7V0B9C5B2K0J8G7C0B0",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 검토보고",
+      "detected": "2026-12-07 06:59 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 대체토론",
+      "detected": "2026-12-07 06:59 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 상정",
+      "detected": "2026-12-07 06:59 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2213920",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 소위회부 → 제안설명",
+      "detected": "2026-12-07 06:59 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_L2J5K0S9T3R0R1P0O5P8X1X7V7W5U9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2218559",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 상정 → 의결",
+      "detected": "2026-12-01 07:14 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 상정",
+      "detected": "2026-12-01 07:14 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 검토보고",
+      "detected": "2026-12-01 07:14 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 대체토론",
+      "detected": "2026-12-01 07:14 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2202231",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2024-11-20|제418회 국회(정기회) 제12차 전체회의",
+      "message": "2024-11-20 · 소관위원회 · 제418회 국회(정기회) 제12차 전체회의 · 제안설명 → 소위회부",
+      "detected": "2026-12-01 07:14 KST",
+      "url": "",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 상정",
+      "detected": "2026-11-30 06:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 제안설명",
+      "detected": "2026-11-30 06:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 대체토론",
+      "detected": "2026-11-30 06:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
+    },
+    {
+      "kind": "심사결과 변경",
+      "number": "2210719",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2025-08-27|제428회 국회(임시회) 제1차 전체회의",
+      "message": "2025-08-27 · 소관위원회 · 제428회 국회(임시회) 제1차 전체회의 · 검토보고 → 소위회부",
+      "detected": "2026-11-30 06:30 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_E2C5D0Y4Z1X0Y1W8X1V1D1E5C8C5B9",
+      "invalid_reason": "동일 회의의 병존 심사 절차를 변경으로 오인"
     }
   ],
   "scope": "22대 의원발의법률안 + 국회 통합 의안검색에서 확인된 정부안·위원장 대안. 원안-대안 관계는 공식 API 참조식별자 직접일치 및 기등록 검증 사례만 사용. 관계 미확인 원안은 별도 관리. 공포는 법제처 공식 의안 상세에서 날짜/법률번호 확인 시에만 표시.",
