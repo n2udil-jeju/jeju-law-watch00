@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09 06:03 KST",
+  "checked_at": "2026-12-09 07:08 KST",
   "bills": [
     {
       "official_alternative": true,
@@ -27,6 +27,27 @@
       "details_ok": true,
       "meetings": [
         {
+          "committee_type": "소관위원회",
+          "date": "2026-12-02",
+          "name": "제439회 국회(정기회) 제13차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-12-02",
+          "name": "제439회 국회(정기회) 제13차 전체회의",
+          "result": "소위심사보고",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-12-02",
+          "name": "제439회 국회(정기회) 제13차 전체회의",
+          "result": "의결",
+          "url": ""
+        },
+        {
           "committee_type": "법제사법위원회",
           "date": "2026-12-08",
           "name": "제439회 국회(정기회) 제16차 전체회의",
@@ -44,10 +65,10 @@
       "proposal_text": "대안의 제안이유 및 주요내용\n제주특별자치도 의회의 전문성 및 의정활동 지원을 강화하고, 「지방의회법」 제정에 따른 지방의회 정책지원 전문인력 운영체계의 변화를 반영하기 위해, 제주특별자치도의 정책연구위원 정수를 도의원 정수 범위까지 확대하며 정책연구위원의 사적 지원 금지를 명시하는 등 관련 제도를 정비하려는 것임.\n\n참고사항\n이 법률안은 행정안전위원회가 제출한 「지방의회법안」 및 「지방자치법 일부개정법률안」의 의결을 전제로 하는 것이므로 같은 법률안이 의결되지 아니하거나 수정의결되는 경우에는 이에 맞추어 조정되어야 할 것임.",
       "proposal_summary": "제주특별자치도 의회의 전문성 및 의정활동 지원을 강화하고, 「지방의회법」 제정에 따른 지방의회 정책지원 전문인력 운영체계의 변화를 반영하기 위해, 제주특별자치도의 정책연구위원 정수를 도의원 정수 범위까지 확대하며 정책연구위원의 사적 지원 금지를 명시하는 등 관련 제도를 정비하려는 것임.",
       "proposal_summary_source": "BPMBILLSUMMARY",
-      "proposal_summary_field": "SUMMARY",
       "proposal_summary_checked_at": "2026-12-09 06:03 KST",
+      "proposal_summary_status": "정상",
       "proposal_summary_attempted_at": "2026-12-09 06:03 KST",
-      "proposal_summary_status": "정상"
+      "proposal_summary_field": "SUMMARY"
     },
     {
       "number": "2222797",
@@ -242,7 +263,7 @@
           "url": ""
         }
       ],
-      "meetings_ok": false,
+      "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
       "stage": "소관위 처리",
@@ -359,7 +380,7 @@
           "url": ""
         }
       ],
-      "meetings_ok": false,
+      "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
       "stage": "소관위 처리",
@@ -480,7 +501,7 @@
           "url": ""
         }
       ],
-      "meetings_ok": false,
+      "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
       "stage": "소관위 심사",
@@ -555,7 +576,7 @@
           "url": ""
         }
       ],
-      "meetings_ok": false,
+      "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
       "stage": "소관위 심사",
@@ -600,6 +621,20 @@
       "integrated_source": "TVBPMBILL11",
       "details_ok": true,
       "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-26",
+          "name": "제433회 국회(임시회) 제3차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-26",
+          "name": "제433회 국회(임시회) 제3차 전체회의",
+          "result": "의결",
+          "url": ""
+        },
         {
           "committee_type": "법제사법위원회",
           "date": "2026-04-22",
@@ -661,6 +696,20 @@
           "name": "제434회 국회(임시회) 제2차 전체회의",
           "result": "상정/제안설명/검토보고/대체토론/의결",
           "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제5차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제5차 전체회의",
+          "result": "의결",
+          "url": ""
         }
       ],
       "meetings_ok": true,
@@ -710,12 +759,48 @@
         "PROM_DT": ""
       },
       "details_ok": true,
-      "meetings": [],
+      "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "제안설명",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "검토보고",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "대체토론",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "소위회부",
+          "url": ""
+        }
+      ],
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 상정",
-      "rank": 55,
+      "stage": "소관위 심사",
+      "rank": 57,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": "",
@@ -756,12 +841,27 @@
         "PROM_DT": ""
       },
       "details_ok": true,
-      "meetings": [],
+      "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-24",
+          "name": "제433회 국회(임시회) 제4차 소위회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-24",
+          "name": "제433회 국회(임시회) 제4차 소위회의",
+          "result": "축조심사",
+          "url": ""
+        }
+      ],
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 접수",
-      "rank": 45,
+      "stage": "소관위 심사(법안소위)",
+      "rank": 58,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": "",
@@ -802,7 +902,57 @@
         "PROM_DT": ""
       },
       "details_ok": true,
-      "meetings": [],
+      "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-16",
+          "name": "제433회 국회(임시회) 제2차 소위회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-17",
+          "name": "제433회 국회(임시회) 제3차 소위회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-24",
+          "name": "제433회 국회(임시회) 제4차 소위회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-24",
+          "name": "제433회 국회(임시회) 제4차 소위회의",
+          "result": "축조심사",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-24",
+          "name": "제433회 국회(임시회) 제4차 소위회의",
+          "result": "의결",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-26",
+          "name": "제433회 국회(임시회) 제3차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-26",
+          "name": "제433회 국회(임시회) 제3차 전체회의",
+          "result": "의결",
+          "url": ""
+        }
+      ],
       "meetings_ok": true,
       "group": "completed",
       "completion_kind": "promulgated",
@@ -859,12 +1009,48 @@
         "PROM_DT": ""
       },
       "details_ok": true,
-      "meetings": [],
+      "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "제안설명",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "검토보고",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "대체토론",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-08-24",
+          "name": "제438회 국회(임시회) 제1차 전체회의",
+          "result": "소위회부",
+          "url": ""
+        }
+      ],
       "meetings_ok": true,
       "group": "ongoing",
       "completion_kind": "",
-      "stage": "소관위 상정",
-      "rank": 55,
+      "stage": "소관위 심사",
+      "rank": 57,
       "promulgation_date": "",
       "ref_ids": [],
       "reference_checked_at": "",
@@ -905,7 +1091,71 @@
         "PROM_DT": ""
       },
       "details_ok": true,
-      "meetings": [],
+      "meetings": [
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "제안설명",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "검토보고",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "대체토론",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-03-19",
+          "name": "제433회 국회(임시회) 제4차 전체회의",
+          "result": "소위회부",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제5차 전체회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제5차 전체회의",
+          "result": "의결",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제8차 소위회의",
+          "result": "상정",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제8차 소위회의",
+          "result": "의결",
+          "url": ""
+        }
+      ],
       "meetings_ok": true,
       "group": "completed",
       "completion_kind": "promulgated",
@@ -2630,6 +2880,173 @@
   ],
   "events": [
     {
+      "kind": "기존 회의기록 편입",
+      "number": "2223737",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-12-02|제439회 국회(정기회) 제13차 전체회의",
+      "event_date": "2026-12-02",
+      "new_eligible": false,
+      "message": "2026-12-02 · 소관위원회 · 제439회 국회(정기회) 제13차 전체회의 · 상정 / 소위심사보고 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_73C1CBAC7E85460DA98AE19A3A699E"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2218559",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "event_date": "2026-03-26",
+      "new_eligible": false,
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 상정 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2218430",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
+      "event_date": "2026-04-17",
+      "new_eligible": false,
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 상정 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2M6Y0Z4N1O7K2D0V0H3F4A6H3K4E6"
+    },
+    {
+      "kind": "심사단계 변경",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "message": "의안번호 2218132 · 소관위 상정 → 소관위 심사",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2218132",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "event_date": "2026-08-24",
+      "new_eligible": false,
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 검토보고 / 대체토론 / 상정 / 소위회부 / 제안설명",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
+    },
+    {
+      "kind": "심사단계 변경",
+      "number": "2217447",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "message": "의안번호 2217447 · 소관위 접수 → 소관위 심사(법안소위)",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2C6A0B3Z0X4Y1G3G3E1G0E3E1C5D3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217447",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "event_date": "2026-03-24",
+      "new_eligible": false,
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 상정 / 축조심사",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_B2C6A0B3Z0X4Y1G3G3E1G0E3E1C5D3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-16|제433회 국회(임시회) 제2차 소위회의",
+      "event_date": "2026-03-16",
+      "new_eligible": false,
+      "message": "2026-03-16 · 소관위원회 · 제433회 국회(임시회) 제2차 소위회의 · 상정",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-17|제433회 국회(임시회) 제3차 소위회의",
+      "event_date": "2026-03-17",
+      "new_eligible": false,
+      "message": "2026-03-17 · 소관위원회 · 제433회 국회(임시회) 제3차 소위회의 · 상정",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-24|제433회 국회(임시회) 제4차 소위회의",
+      "event_date": "2026-03-24",
+      "new_eligible": false,
+      "message": "2026-03-24 · 소관위원회 · 제433회 국회(임시회) 제4차 소위회의 · 상정 / 의결 / 축조심사",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217410",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-26|제433회 국회(임시회) 제3차 전체회의",
+      "event_date": "2026-03-26",
+      "new_eligible": false,
+      "message": "2026-03-26 · 소관위원회 · 제433회 국회(임시회) 제3차 전체회의 · 상정 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_Y2Z6X0Y3F1G1F1D6D0C8C3Y5Y6X0Y8"
+    },
+    {
+      "kind": "심사단계 변경",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "message": "의안번호 2217324 · 소관위 상정 → 소관위 심사",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217324",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-08-24|제438회 국회(임시회) 제1차 전체회의",
+      "event_date": "2026-08-24",
+      "new_eligible": false,
+      "message": "2026-08-24 · 소관위원회 · 제438회 국회(임시회) 제1차 전체회의 · 검토보고 / 대체토론 / 상정 / 소위회부 / 제안설명",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2Y6Z0X3W0W6S1T4R5Q1Q0O4P3X0V1"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-03-19|제433회 국회(임시회) 제4차 전체회의",
+      "event_date": "2026-03-19",
+      "new_eligible": false,
+      "message": "2026-03-19 · 소관위원회 · 제433회 국회(임시회) 제4차 전체회의 · 검토보고 / 대체토론 / 상정 / 소위회부 / 제안설명",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제5차 전체회의",
+      "event_date": "2026-04-17",
+      "new_eligible": false,
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제5차 전체회의 · 상정 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2217211",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
+      "meeting_key": "소관위원회|2026-04-17|제434회 국회(임시회) 제8차 소위회의",
+      "event_date": "2026-04-17",
+      "new_eligible": false,
+      "message": "2026-04-17 · 소관위원회 · 제434회 국회(임시회) 제8차 소위회의 · 상정 / 의결",
+      "detected": "2026-12-09 07:08 KST",
+      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_A2A6X0V3V0T3U1S4T5B1B2A0A8Z9X3"
+    },
+    {
       "kind": "신규 의안",
       "number": "2223737",
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
@@ -3276,14 +3693,6 @@
       "new_eligible": false
     },
     {
-      "kind": "심사단계 변경",
-      "number": "2218132",
-      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
-      "message": "의안번호 2218132 · 소관위 상정 → 소관위 심사",
-      "detected": "2026-11-20 22:57 KST",
-      "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_F2E6C0D4Y0X5X1V5W1V1V0D0B8C3A1"
-    },
-    {
       "kind": "회의정보 변경",
       "number": "2218132",
       "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안",
@@ -3493,34 +3902,34 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-09 06:03 KST",
+      "checked_at": "2026-12-09 07:08 KST",
       "integrated_additions": 4
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2026-12-09 06:03 KST",
+      "checked_at": "2026-12-09 07:08 KST",
       "queries": 4,
       "count": 7
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2026-12-09 06:03 KST",
+      "checked_at": "2026-12-09 07:08 KST",
       "details": 30,
-      "meetings": 23,
+      "meetings": 27,
       "total": 30
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-09 06:03 KST",
+      "checked_at": "2026-12-09 07:08 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인",
-        "2223737": "재조회 오류(기존 검증기록 유지): ValueError"
+        "2223737": "공포항목 미검출(기존 검증기록 유지)"
       },
       "linked": 7,
       "detail_reference_scan": {
-        "candidates": 1,
-        "queried": 1,
+        "candidates": 0,
+        "queried": 0,
         "references_found": 0,
         "errors": 0,
         "query_cap": 8
@@ -3534,14 +3943,14 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-09 06:03 KST"
+      "checked_at": "2026-12-09 07:08 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2026-12-09 06:03 KST",
+      "checked_at": "2026-12-09 07:08 KST",
       "confirmed": 30,
       "total": 30,
-      "queries": 1,
+      "queries": 0,
       "errors": 0
     }
   },
@@ -3610,7 +4019,7 @@
         "2221583",
         "2221642"
       ],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [
         {
           "id": "bill:2221583",
@@ -3676,7 +4085,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3717,7 +4126,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3758,7 +4167,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3779,7 +4188,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
@@ -3809,7 +4218,7 @@
         }
       ],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [
         {
           "id": "name:제주특별자치도설치및국제자유도시조성을위한특별법일부개정법률안(대안)(위원장)",
@@ -3859,7 +4268,7 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-09 06:03 KST",
+      "agenda_checked_at": "2026-12-09 07:08 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
       "agenda_fresh": true
