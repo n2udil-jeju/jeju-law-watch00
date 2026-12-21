@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21 09:23 KST",
+  "checked_at": "2026-12-21 15:22 KST",
   "bills": [
     {
       "official_alternative": true,
@@ -3990,22 +3990,22 @@
   "sources": {
     "assembly": {
       "status": "조회 오류",
-      "checked_at": "2026-12-21 09:23 KST"
+      "checked_at": "2026-12-21 15:22 KST"
     },
     "schedule": {
       "status": "국회 API 미확인",
-      "checked_at": "2026-12-21 09:23 KST"
+      "checked_at": "2026-12-21 15:22 KST"
     },
     "detail": {
       "status": "미확인",
-      "checked_at": "2026-12-21 09:23 KST",
+      "checked_at": "2026-12-21 15:22 KST",
       "details": 0,
       "meetings": 0,
       "total": 30
     },
     "alternatives": {
       "status": "기존 검증 기록 유지(통합 API 미확인)",
-      "checked_at": "2026-12-21 09:23 KST",
+      "checked_at": "2026-12-21 15:22 KST",
       "details": {
         "2218559": "재조회 오류(기존 검증기록 유지): URLError",
         "2218430": "재조회 오류(기존 검증기록 유지): URLError",
@@ -4022,11 +4022,11 @@
     },
     "integrated_bills": {
       "status": "조회 오류: URLError",
-      "checked_at": "2026-12-21 09:23 KST"
+      "checked_at": "2026-12-21 15:22 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2026-12-21 09:23 KST",
+      "checked_at": "2026-12-21 15:22 KST",
       "confirmed": 30,
       "total": 30,
       "queries": 0,
