@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 08:06 KST",
+  "checked_at": "2026-12-22 12:56 KST",
   "bills": [
     {
       "official_alternative": true,
@@ -634,6 +634,13 @@
           "name": "제433회 국회(임시회) 제3차 전체회의",
           "result": "의결",
           "url": ""
+        },
+        {
+          "committee_type": "법제사법위원회",
+          "date": "2026-04-22",
+          "name": "제434회 국회(임시회) 제3차 전체회의",
+          "result": "상정/제안설명/검토보고/대체토론/의결",
+          "url": ""
         }
       ],
       "meetings_ok": true,
@@ -683,6 +690,13 @@
       "integrated_source": "TVBPMBILL11",
       "details_ok": true,
       "meetings": [
+        {
+          "committee_type": "법제사법위원회",
+          "date": "2026-04-17",
+          "name": "제434회 국회(임시회) 제2차 전체회의",
+          "result": "상정/제안설명/검토보고/대체토론/의결",
+          "url": ""
+        },
         {
           "committee_type": "소관위원회",
           "date": "2026-04-17",
@@ -2866,6 +2880,28 @@
   ],
   "events": [
     {
+      "kind": "기존 회의기록 편입",
+      "number": "2218559",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "법제사법위원회|2026-04-22|제434회 국회(임시회) 제3차 전체회의",
+      "event_date": "2026-04-22",
+      "new_eligible": false,
+      "message": "2026-04-22 · 법제사법위원회 · 제434회 국회(임시회) 제3차 전체회의 · 상정/제안설명/검토보고/대체토론/의결",
+      "detected": "2026-12-22 12:56 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2Z6G0Y3Z2P5Q2A2N4M4M2V3P9G9R3"
+    },
+    {
+      "kind": "기존 회의기록 편입",
+      "number": "2218430",
+      "title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법 일부개정법률안(대안)",
+      "meeting_key": "법제사법위원회|2026-04-17|제434회 국회(임시회) 제2차 전체회의",
+      "event_date": "2026-04-17",
+      "new_eligible": false,
+      "message": "2026-04-17 · 법제사법위원회 · 제434회 국회(임시회) 제2차 전체회의 · 상정/제안설명/검토보고/대체토론/의결",
+      "detected": "2026-12-22 12:56 KST",
+      "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2M6Y0Z4N1O7K2D0V0H3F4A6H3K4E6"
+    },
+    {
       "number": "",
       "schedule_id": "410b8a193d7614313cc0ae9a",
       "title": "법제사법위원회 위원회 전체회의 일정",
@@ -3976,25 +4012,25 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2026-12-22 08:06 KST",
+      "checked_at": "2026-12-22 12:56 KST",
       "integrated_additions": 4
     },
     "schedule": {
-      "status": "일부 확인",
-      "checked_at": "2026-12-22 08:06 KST",
+      "status": "정상",
+      "checked_at": "2026-12-22 12:56 KST",
       "queries": 4,
-      "errors": 1
+      "count": 3
     },
     "detail": {
-      "status": "일부 확인",
-      "checked_at": "2026-12-22 08:06 KST",
-      "details": 29,
+      "status": "정상",
+      "checked_at": "2026-12-22 12:56 KST",
+      "details": 30,
       "meetings": 27,
       "total": 30
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2026-12-22 08:06 KST",
+      "checked_at": "2026-12-22 12:56 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인",
@@ -4002,8 +4038,8 @@
       },
       "linked": 7,
       "detail_reference_scan": {
-        "candidates": 8,
-        "queried": 8,
+        "candidates": 0,
+        "queried": 0,
         "references_found": 0,
         "errors": 0,
         "query_cap": 8
@@ -4017,11 +4053,11 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2026-12-22 08:06 KST"
+      "checked_at": "2026-12-22 12:56 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2026-12-22 08:06 KST",
+      "checked_at": "2026-12-22 12:56 KST",
       "confirmed": 30,
       "total": 30,
       "queries": 0,
@@ -4065,10 +4101,10 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-22 01:16 KST",
+      "agenda_checked_at": "2026-12-22 12:56 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
-      "agenda_fresh": false
+      "agenda_fresh": true
     },
     {
       "id": "410b8a193d7614313cc0ae9a",
@@ -4086,10 +4122,10 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-22 01:16 KST",
+      "agenda_checked_at": "2026-12-22 12:56 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
-      "agenda_fresh": false
+      "agenda_fresh": true
     },
     {
       "id": "680ab4c6816cadac7979544a",
@@ -4127,10 +4163,10 @@
       "agenda_status": "공개 안건 중 제주특별법 없음",
       "agenda_items": [],
       "confirmed_bill_numbers": [],
-      "agenda_checked_at": "2026-12-22 01:16 KST",
+      "agenda_checked_at": "2026-12-22 12:56 KST",
       "agenda_baseline": [],
       "agenda_upcoming": false,
-      "agenda_fresh": false
+      "agenda_fresh": true
     }
   ],
   "invalidated_events": [
