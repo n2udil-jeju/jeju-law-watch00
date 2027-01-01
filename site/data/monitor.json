@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02 03:13 KST",
+  "checked_at": "2027-01-02 08:43 KST",
   "bills": [
     {
       "number": "2224653",
@@ -397,13 +397,6 @@
           "committee_type": "소관위원회",
           "date": "2026-12-02",
           "name": "제439회 국회(정기회) 제13차 전체회의",
-          "result": "상정",
-          "url": ""
-        },
-        {
-          "committee_type": "소관위원회",
-          "date": "2026-12-02",
-          "name": "제439회 국회(정기회) 제13차 전체회의",
           "result": "소위심사보고",
           "url": ""
         },
@@ -412,6 +405,13 @@
           "date": "2026-12-02",
           "name": "제439회 국회(정기회) 제13차 전체회의",
           "result": "의결",
+          "url": ""
+        },
+        {
+          "committee_type": "소관위원회",
+          "date": "2026-12-02",
+          "name": "제439회 국회(정기회) 제13차 전체회의",
+          "result": "상정",
           "url": ""
         },
         {
@@ -2073,7 +2073,7 @@
       "rank": 200,
       "promulgation_date": "2026-06-02",
       "ref_ids": [],
-      "reference_checked_at": "2027-01-01 06:24 KST",
+      "reference_checked_at": "2027-01-02 08:43 KST",
       "related_alternative": {
         "number": "2218559",
         "promulgation_date": "2026-06-02",
@@ -2512,7 +2512,7 @@
       "rank": 200,
       "promulgation_date": "2026-06-02",
       "ref_ids": [],
-      "reference_checked_at": "2027-01-01 06:24 KST",
+      "reference_checked_at": "2027-01-02 08:43 KST",
       "related_alternative": {
         "number": "2218559",
         "promulgation_date": "2026-06-02",
@@ -4091,25 +4091,25 @@
   "sources": {
     "assembly": {
       "status": "정상",
-      "checked_at": "2027-01-02 03:13 KST",
+      "checked_at": "2027-01-02 08:43 KST",
       "integrated_additions": 4
     },
     "schedule": {
       "status": "정상",
-      "checked_at": "2027-01-02 03:13 KST",
+      "checked_at": "2027-01-02 08:43 KST",
       "queries": 4,
       "count": 0
     },
     "detail": {
       "status": "정상",
-      "checked_at": "2027-01-02 03:13 KST",
+      "checked_at": "2027-01-02 08:43 KST",
       "details": 32,
       "meetings": 27,
       "total": 32
     },
     "alternatives": {
       "status": "공식 API 자동 탐색",
-      "checked_at": "2027-01-02 03:13 KST",
+      "checked_at": "2027-01-02 08:43 KST",
       "details": {
         "2218559": "공식 페이지 재확인",
         "2218430": "공식 페이지 재확인",
@@ -4117,8 +4117,8 @@
       },
       "linked": 7,
       "detail_reference_scan": {
-        "candidates": 8,
-        "queried": 8,
+        "candidates": 2,
+        "queried": 2,
         "references_found": 0,
         "errors": 0,
         "query_cap": 8
@@ -4132,11 +4132,11 @@
     },
     "integrated_bills": {
       "status": "정상",
-      "checked_at": "2027-01-02 03:13 KST"
+      "checked_at": "2027-01-02 08:43 KST"
     },
     "proposal_summary": {
       "status": "정상",
-      "checked_at": "2027-01-02 03:13 KST",
+      "checked_at": "2027-01-02 08:43 KST",
       "confirmed": 32,
       "total": 32,
       "queries": 0,
